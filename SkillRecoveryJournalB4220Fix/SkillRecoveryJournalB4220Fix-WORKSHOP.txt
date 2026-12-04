@@ -1,0 +1,57 @@
+[h1]技能恢复日志 - Build 42.20 重生与账本修复[/h1]
+[b]版本 1.1.0 | Mod ID: SkillRecoveryJournalB4220Fix[/b]
+
+修复角色重生后无法恢复经验，以及中文等非 ASCII 字符在技能日志账本中保存、读取后发生变化的问题。
+
+本补丁由独立适配代码组成，必须安装并保留未修改的原版及其依赖。
+原版作者：[b]Chuckleberry Finn[/b]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2503622437]原版 Skill Recovery Journal 创意工坊页面[/url]
+
+[h2]修复内容[/h2]
+[list]
+[*]支持中文、俄文、重音字符和 emoji 的账本存取。
+[*]以 UTF-8 按行读取账本，避免旧逐字节输入循环和错误转码造成的膨胀。
+[*]新 JSON 优先于旧 TXT；保留旧 TXT，避免空迁移标记覆盖有效数据。
+[*]保存前生成待提交副本，覆盖旧 JSON 前备份，保存后重新读取校验。
+[*]文件读取失败、损坏、过大或记录缺失时保留原数据并报告问题。
+[*]角色死亡时清理该生命的阅读经验状态，兼容原版旧字段与新的 readXP 字段。
+[*]升级原 1.0 补丁时，只补充一次新阅读字段清理，不重复重置扣除经验和起始技能。
+[*]保留原版经验计算、阅读权限与显示交互逻辑。
+[/list]
+
+[h2]安装与升级[/h2]
+完全退出游戏，停服后更新。保持原 Mod ID 启用，加载顺序为：原版依赖 → Error Magnifier → Skill Recovery Journal → 本补丁。多人服的服务器和客户端使用相同版本。
+
+[h2]已损坏的账本[/h2]
+本版修复后续读写，不自动猜测或合并历史乱码记录。已经被空数据覆盖、又没有备份的经验无法自动恢复。记录缺失时会明确报错，保留文件供恢复。
+
+旧 .txt 保持不变；.srjfix-backup 保存上一次覆盖前的 JSON；.srjfix-pending 保存最近一次尝试写入的完整内容。恢复前请停服并保留这些文件。原版仍存在相应缺陷时，停用补丁可能再次破坏账本。
+
+[h2]验证范围[/h2]
+Build 42.20.x；针对原版 42.20.1 分支的 2026-08-19 和 2026-09-01 代码完成游戏 Kahlua 运行时回归，文件接口采用隔离模拟。尚未进行真实多人服务器联机实测。
+
+[hr][/hr]
+
+[h1]Skill Recovery Journal - Build 42.20 Respawn & Ledger Fix[/h1]
+[b]Version 1.1.0 | Mod ID: SkillRecoveryJournalB4220Fix[/b]
+
+An independent compatibility add-on. Requires the unmodified original Skill Recovery Journal and its dependencies.
+Original author: [b]Chuckleberry Finn[/b]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2503622437]Original mod on Steam Workshop[/url]
+
+[list]
+[*]Correct Unicode ledger round trips, including CJK, Cyrillic, accented names and emoji.
+[*]Use UTF-8 line reading instead of the old byte-input loop.
+[*]Prefer current JSON ledgers and retain legacy TXT files, preventing repeated migration from overwriting valid records.
+[*]Verify pending writes, back up existing JSON, and verify the final saved content.
+[*]Preserve damaged, unreadable, oversized or missing-record ledgers instead of silently replacing them.
+[*]Reset per-life read XP on death, including the current upstream readXP field.
+[*]Keep upstream XP calculations, reading permissions and display behavior.
+[/list]
+
+Exit the game and stop the server before updating. Load after the original mod. Servers and clients should use the same version.
+
+This update prevents future corruption. It does not guess or merge already-corrupted historical records or recreate XP that was overwritten without a backup. The retained TXT, .srjfix-backup and .srjfix-pending files can help with offline recovery.
+
+Validated against the original 42.20.1 branch at the August 19 and September 1, 2026 revisions using the game's Kahlua VM and isolated file API doubles. Live multiplayer validation is still pending.
+

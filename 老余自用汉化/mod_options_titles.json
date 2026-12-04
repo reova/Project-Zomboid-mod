@@ -1,0 +1,1213 @@
+{
+  "comboValues": [
+    {
+      "modOptionsId": "MoodlesInLua",
+      "optionId": "MoodleBorderSet",
+      "source": "Workshop 3395171770 / Moodles In Lua border textures",
+      "sourceFile": "mods/MoodlesInLua/42.20/media/lua/client/MoodlesIn.lua",
+      "values": [
+        {
+          "sourceValue": "Default",
+          "translationKey": "UI_LaoYu_ModOptionsValue_Common_Default",
+          "zhCN": "默认"
+        }
+      ],
+      "workshopId": "3395171770"
+    },
+    {
+      "modOptionsId": "MoodlesInLua",
+      "optionId": "MoodleIconSet",
+      "source": "Workshop 3395171770 / Moodles In Lua icon textures",
+      "sourceFile": "mods/MoodlesInLua/42.20/media/lua/client/MoodlesIn.lua",
+      "values": [
+        {
+          "sourceValue": "Disabled",
+          "translationKey": "UI_LaoYu_ModOptionsValue_Common_Disabled",
+          "zhCN": "禁用"
+        },
+        {
+          "sourceValue": "Default",
+          "translationKey": "UI_LaoYu_ModOptionsValue_Common_Default",
+          "zhCN": "默认"
+        }
+      ],
+      "workshopId": "3395171770"
+    },
+    {
+      "modOptionsId": "ContextMenuIcons",
+      "optionId": "icons_iconpack_selection",
+      "source": "Workshop 3634921763",
+      "values": [
+        {
+          "sourceValue": "Simple",
+          "translationKey": "UI_LaoYu_ModOptionsValue_ContextMenuIcons_Simple",
+          "zhCN": "简约"
+        }
+      ],
+      "workshopId": "3634921763"
+    },
+    {
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "usesSortDir",
+      "source": "Workshop 3477237184 / Item Details",
+      "values": [
+        {
+          "sourceValue": "Descending",
+          "translationKey": "UI_LaoYu_ModOptionsValue_Common_Descending",
+          "zhCN": "降序"
+        },
+        {
+          "sourceValue": "Ascending",
+          "translationKey": "UI_LaoYu_ModOptionsValue_Common_Ascending",
+          "zhCN": "升序"
+        }
+      ],
+      "workshopId": "3477237184"
+    },
+    {
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "weaponSortDir",
+      "source": "Workshop 3477237184 / Item Details",
+      "values": [
+        {
+          "sourceValue": "Descending",
+          "translationKey": "UI_LaoYu_ModOptionsValue_Common_Descending",
+          "zhCN": "降序"
+        },
+        {
+          "sourceValue": "Ascending",
+          "translationKey": "UI_LaoYu_ModOptionsValue_Common_Ascending",
+          "zhCN": "升序"
+        }
+      ],
+      "workshopId": "3477237184"
+    },
+    {
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "vehicleSortDir",
+      "source": "Workshop 3477237184 / Item Details",
+      "values": [
+        {
+          "sourceValue": "Descending",
+          "translationKey": "UI_LaoYu_ModOptionsValue_Common_Descending",
+          "zhCN": "降序"
+        },
+        {
+          "sourceValue": "Ascending",
+          "translationKey": "UI_LaoYu_ModOptionsValue_Common_Ascending",
+          "zhCN": "升序"
+        }
+      ],
+      "workshopId": "3477237184"
+    },
+    {
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "clothesSortDir",
+      "source": "Workshop 3477237184 / Item Details",
+      "values": [
+        {
+          "sourceValue": "Descending",
+          "translationKey": "UI_LaoYu_ModOptionsValue_Common_Descending",
+          "zhCN": "降序"
+        },
+        {
+          "sourceValue": "Ascending",
+          "translationKey": "UI_LaoYu_ModOptionsValue_Common_Ascending",
+          "zhCN": "升序"
+        }
+      ],
+      "workshopId": "3477237184"
+    },
+    {
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "foodSortDir",
+      "source": "Workshop 3477237184 / Item Details",
+      "values": [
+        {
+          "sourceValue": "Descending",
+          "translationKey": "UI_LaoYu_ModOptionsValue_Common_Descending",
+          "zhCN": "降序"
+        },
+        {
+          "sourceValue": "Ascending",
+          "translationKey": "UI_LaoYu_ModOptionsValue_Common_Ascending",
+          "zhCN": "升序"
+        }
+      ],
+      "workshopId": "3477237184"
+    },
+    {
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "fluidSortDir",
+      "source": "Workshop 3477237184 / Item Details",
+      "values": [
+        {
+          "sourceValue": "Descending",
+          "translationKey": "UI_LaoYu_ModOptionsValue_Common_Descending",
+          "zhCN": "降序"
+        },
+        {
+          "sourceValue": "Ascending",
+          "translationKey": "UI_LaoYu_ModOptionsValue_Common_Ascending",
+          "zhCN": "升序"
+        }
+      ],
+      "workshopId": "3477237184"
+    }
+  ],
+  "optionTexts": [
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Border texture pack:",
+          "zhCN": "边框纹理包："
+        },
+        "tooltip": {
+          "sourceValue": "tooltip",
+          "zhCN": "选择状态图标的边框纹理包。"
+        }
+      },
+      "modOptionsId": "MoodlesInLua",
+      "optionId": "MoodleBorderSet",
+      "source": "Workshop 3395171770 / Moodles In Lua",
+      "sourceFile": "mods/MoodlesInLua/42.20/media/lua/client/MoodlesIn.lua",
+      "workshopId": "3395171770"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Moodle texture pack:",
+          "zhCN": "状态图标纹理包："
+        },
+        "tooltip": {
+          "sourceValue": "tooltip",
+          "zhCN": "选择状态图标纹理包。"
+        }
+      },
+      "modOptionsId": "MoodlesInLua",
+      "optionId": "MoodleIconSet",
+      "source": "Workshop 3395171770 / Moodles In Lua",
+      "sourceFile": "mods/MoodlesInLua/42.20/media/lua/client/MoodlesIn.lua",
+      "workshopId": "3395171770"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Weapon progression: marks, bonds, and blooded effects",
+          "zhCN": "武器成长：铭印、羁绊与血契效果"
+        },
+        "tooltip": {
+          "sourceValue": "Weapon progression: marks, bonds, and blooded effects",
+          "zhCN": "武器成长：铭印、羁绊与血契效果"
+        }
+      },
+      "modOptionsId": "TooltipLib",
+      "optionId": "provider_VorpallySauced",
+      "source": "Workshop 3645781559 / VorpallySauced provider",
+      "sourceFile": "mods/VorpallySauced/42/media/lua/client/VorpallySauced/Tooltips.lua",
+      "workshopId": "3645781559"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Soul transfer indicator on dismantled weapon parts",
+          "zhCN": "拆卸武器配件时显示灵魂转移提示"
+        },
+        "tooltip": {
+          "sourceValue": "Soul transfer indicator on dismantled weapon parts",
+          "zhCN": "拆卸武器配件时显示灵魂转移提示"
+        }
+      },
+      "modOptionsId": "TooltipLib",
+      "optionId": "provider_VorpallySauced_Transfer",
+      "source": "Workshop 3645781559 / VorpallySauced provider",
+      "sourceFile": "mods/VorpallySauced/42/media/lua/client/VorpallySauced/Tooltips.lua",
+      "workshopId": "3645781559"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Vorpal Shard lore description (auto-wrapped)",
+          "zhCN": "断界碎片背景说明（自动换行）"
+        },
+        "tooltip": {
+          "sourceValue": "Vorpal Shard lore description (auto-wrapped)",
+          "zhCN": "断界碎片背景说明（自动换行）"
+        }
+      },
+      "modOptionsId": "TooltipLib",
+      "optionId": "provider_VorpallySauced_ShardLore",
+      "source": "Workshop 3645781559 / VorpallySauced provider",
+      "sourceFile": "mods/VorpallySauced/42/media/lua/client/VorpallySauced/Tooltips.lua",
+      "workshopId": "3645781559"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Climb Up",
+          "zhCN": "向上攀爬"
+        },
+        "tooltip": {
+          "sourceValue": "From the ground to the top of the vehicle.",
+          "zhCN": "从地面攀爬到车顶。"
+        }
+      },
+      "modOptionsId": "WayMoreCarsOptionsID",
+      "optionId": "UpCarsID",
+      "source": "Workshop 3520758551 / More Car Features",
+      "sourceFile": "mods/More Car Features + Spawn Zones Expansion/42/media/lua/client/ISClimbVehiclesFolder/ISClimbVehicle_Options.lua",
+      "workshopId": "3520758551"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Drop Down",
+          "zhCN": "向下跳落"
+        },
+        "tooltip": {
+          "sourceValue": "From the top of the vehicle to the ground.",
+          "zhCN": "从车顶跳到地面。"
+        }
+      },
+      "modOptionsId": "WayMoreCarsOptionsID",
+      "optionId": "DownCarsID",
+      "source": "Workshop 3520758551 / More Car Features",
+      "sourceFile": "mods/More Car Features + Spawn Zones Expansion/42/media/lua/client/ISClimbVehiclesFolder/ISClimbVehicle_Options.lua",
+      "workshopId": "3520758551"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Climb Up (Inside)",
+          "zhCN": "从车内向上攀爬"
+        },
+        "tooltip": {
+          "sourceValue": "From the seat of the vehicle to the top.",
+          "zhCN": "从座位攀爬到车顶。"
+        }
+      },
+      "modOptionsId": "WayMoreCarsOptionsID",
+      "optionId": "UpHatchesID",
+      "source": "Workshop 3520758551 / More Car Features",
+      "sourceFile": "mods/More Car Features + Spawn Zones Expansion/42/media/lua/client/ISClimbVehiclesFolder/ISClimbVehicle_Options.lua",
+      "workshopId": "3520758551"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Drop Down (Inside)",
+          "zhCN": "从车顶进入车内"
+        },
+        "tooltip": {
+          "sourceValue": "From the top of the vehicle to the seat.",
+          "zhCN": "从车顶回到座位。"
+        }
+      },
+      "modOptionsId": "WayMoreCarsOptionsID",
+      "optionId": "DownHatchesID",
+      "source": "Workshop 3520758551 / More Car Features",
+      "sourceFile": "mods/More Car Features + Spawn Zones Expansion/42/media/lua/client/ISClimbVehiclesFolder/ISClimbVehicle_Options.lua",
+      "workshopId": "3520758551"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Drop Down (Outside) Conditional",
+          "zhCN": "车外落地组合键"
+        },
+        "tooltip": {
+          "sourceValue": "Used in Combination with 'Drop Down (Outside)' keybind. If set to NONE, it only uses one key press for the 'Drop Down (Outside)' keybind.",
+          "zhCN": "与“从车顶跳到车外”按键组合使用。若设为“无”，则“从车顶跳到车外”只需按一次对应按键。"
+        }
+      },
+      "modOptionsId": "WayMoreCarsOptionsID",
+      "optionId": "SidesHatchesConditionalID",
+      "source": "Workshop 3520758551 / More Car Features",
+      "sourceFile": "mods/More Car Features + Spawn Zones Expansion/42/media/lua/client/ISClimbVehiclesFolder/ISClimbVehicle_Options.lua",
+      "workshopId": "3520758551"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Drop Down (Outside) + Conditional (Above Option)",
+          "zhCN": "从车顶跳到车外＋上方组合键"
+        },
+        "tooltip": {
+          "sourceValue": "From the top of the vehicle to the ground.",
+          "zhCN": "从车顶跳到地面。"
+        }
+      },
+      "modOptionsId": "WayMoreCarsOptionsID",
+      "optionId": "SidesHatchesID",
+      "source": "Workshop 3520758551 / More Car Features",
+      "sourceFile": "mods/More Car Features + Spawn Zones Expansion/42/media/lua/client/ISClimbVehiclesFolder/ISClimbVehicle_Options.lua",
+      "workshopId": "3520758551"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Jump Car",
+          "zhCN": "让汽车跳起"
+        },
+        "tooltip": {
+          "sourceValue": "Press once to make the car you are in jump while in it.",
+          "zhCN": "乘车时按一次，使当前车辆跳起。"
+        }
+      },
+      "modOptionsId": "WayMoreCarsExtraOptionsID",
+      "optionId": "jumpCarsID",
+      "source": "Workshop 3520758551 / More Car Features debug options",
+      "sourceFile": "mods/More Car Features + Spawn Zones Expansion/42/media/lua/client/Experimental/ExperimentalModOptions.lua",
+      "workshopId": "3520758551"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Launch Car",
+          "zhCN": "让汽车翻转"
+        },
+        "tooltip": {
+          "sourceValue": "Press once to make the car you are in flip while in it.",
+          "zhCN": "乘车时按一次，使当前车辆翻转。"
+        }
+      },
+      "modOptionsId": "WayMoreCarsExtraOptionsID",
+      "optionId": "launchCarsID",
+      "source": "Workshop 3520758551 / More Car Features debug options",
+      "sourceFile": "mods/More Car Features + Spawn Zones Expansion/42/media/lua/client/Experimental/ExperimentalModOptions.lua",
+      "workshopId": "3520758551"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Car Conditional",
+          "zhCN": "车辆范围组合键"
+        },
+        "tooltip": {
+          "sourceValue": "Hold before both previous commands to only affect other cars in a set radius around the car you are in rather than only the car you are in.",
+          "zhCN": "使用前两个指令前按住此键，将效果改为作用于当前车辆周围一定范围内的其他车辆，而不是仅作用于当前车辆。"
+        }
+      },
+      "modOptionsId": "WayMoreCarsExtraOptionsID",
+      "optionId": "carsCondID",
+      "source": "Workshop 3520758551 / More Car Features debug options",
+      "sourceFile": "mods/More Car Features + Spawn Zones Expansion/42/media/lua/client/Experimental/ExperimentalModOptions.lua",
+      "workshopId": "3520758551"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Gunworks: Toggle underbarrel",
+          "zhCN": "枪械工坊：切换下挂武器"
+        }
+      },
+      "modOptionsId": "Gunworks",
+      "optionId": "Gunworks_UnderbarrelUse",
+      "source": "Workshop 3722064198 / Gunworks",
+      "sourceFile": "mods/Gunworks_gang_framework/42.13/media/lua/client/WeaponSystems/ISUI/GunworksKeybinds.lua",
+      "workshopId": "3722064198"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Gunworks: Open weapon loader UI",
+          "zhCN": "枪械工坊：打开武器装填界面"
+        }
+      },
+      "modOptionsId": "Gunworks",
+      "optionId": "Gunworks_OpenLoaderUI",
+      "source": "Workshop 3722064198 / Gunworks",
+      "sourceFile": "mods/Gunworks_gang_framework/42.13/media/lua/client/WeaponSystems/ISUI/GunworksKeybinds.lua",
+      "workshopId": "3722064198"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Gunworks: Cycle fire mode",
+          "zhCN": "枪械工坊：循环切换射击模式"
+        }
+      },
+      "modOptionsId": "Gunworks",
+      "optionId": "Gunworks_SwitchFirerate",
+      "source": "Workshop 3722064198 / Gunworks",
+      "sourceFile": "mods/Gunworks_gang_framework/42.13/media/lua/client/WeaponSystems/ISUI/GunworksKeybinds.lua",
+      "workshopId": "3722064198"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Show labels",
+          "zhCN": "显示标签"
+        },
+        "tooltip": {
+          "sourceValue": "Show labels (Condition/Nutrition/Remaining etc.)",
+          "zhCN": "显示标签（耐久度／营养／剩余量等）"
+        }
+      },
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "showLabels",
+      "source": "Workshop 3477237184 / Item Details",
+      "sourceFile": "mods/BravoItemDetails/42.13/media/lua/client/BravoItemDetailsConfig.lua",
+      "workshopId": "3477237184"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Show progress bars",
+          "zhCN": "显示进度条"
+        },
+        "tooltip": {
+          "sourceValue": "Show progress bars (red to green bar)",
+          "zhCN": "显示由红色渐变为绿色的进度条"
+        }
+      },
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "showBars",
+      "source": "Workshop 3477237184 / Item Details",
+      "sourceFile": "mods/BravoItemDetails/42.13/media/lua/client/BravoItemDetailsConfig.lua",
+      "workshopId": "3477237184"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Show numeric value",
+          "zhCN": "显示数值"
+        },
+        "tooltip": {
+          "sourceValue": "Show the numeric value (x/y or x%)",
+          "zhCN": "显示数值（当前值／最大值或百分比）"
+        }
+      },
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "showNumeric",
+      "source": "Workshop 3477237184 / Item Details",
+      "sourceFile": "mods/BravoItemDetails/42.13/media/lua/client/BravoItemDetailsConfig.lua",
+      "workshopId": "3477237184"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Show Nutritionist food stats",
+          "zhCN": "显示营养师食物数据"
+        },
+        "tooltip": {
+          "sourceValue": "Show calories, carbs, proteins and fats (requires Nutritionist trait)",
+          "zhCN": "显示热量、碳水化合物、蛋白质和脂肪（需要“营养师”特性）"
+        }
+      },
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "showNutritionist",
+      "source": "Workshop 3477237184 / Item Details",
+      "sourceFile": "mods/BravoItemDetails/42.13/media/lua/client/BravoItemDetailsConfig.lua",
+      "workshopId": "3477237184"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Enable Sorting of Stack-items",
+          "zhCN": "启用堆叠物品排序"
+        },
+        "tooltip": {
+          "sourceValue": "Sort individual stacks depending on either condition, hunger, fluid amount or uses left.",
+          "zhCN": "按耐久度、饥饿值、液体量或剩余使用次数对堆叠中的物品排序。"
+        }
+      },
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "enableSort",
+      "source": "Workshop 3477237184 / Item Details",
+      "sourceFile": "mods/BravoItemDetails/42.13/media/lua/client/BravoItemDetailsConfig.lua",
+      "workshopId": "3477237184"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Maximum Stack-items to sort",
+          "zhCN": "参与排序的最大堆叠物品数"
+        },
+        "tooltip": {
+          "sourceValue": "Maximum number of items in a stack to sort. Not recommmended to set this over 100 due to performance reasons. Default: 50",
+          "zhCN": "单个堆叠中参与排序的最大物品数量。出于性能考虑，不建议设为 100 以上。默认：50"
+        }
+      },
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "maxSort",
+      "source": "Workshop 3477237184 / Item Details",
+      "sourceFile": "mods/BravoItemDetails/42.13/media/lua/client/BravoItemDetailsConfig.lua",
+      "workshopId": "3477237184"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Uses Sort Direction",
+          "zhCN": "使用次数排序方向"
+        }
+      },
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "usesSortDir",
+      "source": "Workshop 3477237184 / Item Details",
+      "sourceFile": "mods/BravoItemDetails/42.13/media/lua/client/BravoItemDetailsConfig.lua",
+      "workshopId": "3477237184"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Weapons/Tools Sort Direction",
+          "zhCN": "武器／工具排序方向"
+        }
+      },
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "weaponSortDir",
+      "source": "Workshop 3477237184 / Item Details",
+      "sourceFile": "mods/BravoItemDetails/42.13/media/lua/client/BravoItemDetailsConfig.lua",
+      "workshopId": "3477237184"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Vehicle parts Sort Direction",
+          "zhCN": "车辆零件排序方向"
+        }
+      },
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "vehicleSortDir",
+      "source": "Workshop 3477237184 / Item Details",
+      "sourceFile": "mods/BravoItemDetails/42.13/media/lua/client/BravoItemDetailsConfig.lua",
+      "workshopId": "3477237184"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Clothes Sort Direction",
+          "zhCN": "服装排序方向"
+        }
+      },
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "clothesSortDir",
+      "source": "Workshop 3477237184 / Item Details",
+      "sourceFile": "mods/BravoItemDetails/42.13/media/lua/client/BravoItemDetailsConfig.lua",
+      "workshopId": "3477237184"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Food Sort Direction",
+          "zhCN": "食物排序方向"
+        }
+      },
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "foodSortDir",
+      "source": "Workshop 3477237184 / Item Details",
+      "sourceFile": "mods/BravoItemDetails/42.13/media/lua/client/BravoItemDetailsConfig.lua",
+      "workshopId": "3477237184"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Fluid Sort Direction",
+          "zhCN": "液体排序方向"
+        }
+      },
+      "modOptionsId": "BravoItemDetails",
+      "optionId": "fluidSortDir",
+      "source": "Workshop 3477237184 / Item Details",
+      "sourceFile": "mods/BravoItemDetails/42.13/media/lua/client/BravoItemDetailsConfig.lua",
+      "workshopId": "3477237184"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Don't show when injured",
+          "zhCN": "受伤时不显示"
+        },
+        "tooltip": {
+          "sourceValue": "If enabled, the floating text when you get injured will not appear.",
+          "zhCN": "启用后，受伤时不会显示浮动提示文字。"
+        }
+      },
+      "modOptionsId": "PainSense",
+      "optionId": "hideInjuryNotify",
+      "source": "Workshop 3599368309 / Pain Sense",
+      "sourceFile": "mods/PainSense/42.20/media/lua/client/InjuryIndicator.lua",
+      "workshopId": "3599368309"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Don't show when healed",
+          "zhCN": "痊愈时不显示"
+        },
+        "tooltip": {
+          "sourceValue": "If enabled, the floating text when a wound heals will not appear.",
+          "zhCN": "启用后，伤口痊愈时不会显示浮动提示文字。"
+        }
+      },
+      "modOptionsId": "PainSense",
+      "optionId": "hideHealNotify",
+      "source": "Workshop 3599368309 / Pain Sense",
+      "sourceFile": "mods/PainSense/42.20/media/lua/client/InjuryIndicator.lua",
+      "workshopId": "3599368309"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Unequip held items",
+          "zhCN": "卸下手持物品"
+        },
+        "tooltip": {
+          "sourceValue": "If disabled, don't unequip any item in your hands unless needed by exercise equipment",
+          "zhCN": "关闭后，除非锻炼器材需要，否则不会卸下手中的物品。"
+        }
+      },
+      "modOptionsId": "ExerciseWithGearAgain",
+      "optionId": "unequipHeldItems",
+      "source": "Workshop 3390760692 / Exercise With Gear",
+      "sourceFile": "mods/ExerciseWithGearAgain/42/media/lua/client/ExerciseWithGear.lua",
+      "workshopId": "3390760692"
+    },
+    {
+      "fields": {
+        "name": {
+          "sourceValue": "Unequip worn items",
+          "zhCN": "卸下穿戴物品"
+        },
+        "tooltip": {
+          "sourceValue": "Unequip worn items, e.g. your backpack",
+          "zhCN": "卸下穿戴中的物品，例如背包。"
+        }
+      },
+      "modOptionsId": "ExerciseWithGearAgain",
+      "optionId": "unequipWornItems",
+      "source": "Workshop 3390760692 / Exercise With Gear",
+      "sourceFile": "mods/ExerciseWithGearAgain/42/media/lua/client/ExerciseWithGear.lua",
+      "workshopId": "3390760692"
+    }
+  ],
+  "rowTexts": [
+    {
+      "modOptionsId": "MoodlesInLua",
+      "rowType": "description",
+      "source": "Workshop 3395171770 / Moodles In Lua",
+      "sourceFile": "mods/MoodlesInLua/42.20/media/lua/client/MoodlesIn.lua",
+      "sourceValue": "Select custom textures for moodles",
+      "translationKey": "UI_LaoYu_ModOptionsRow_MoodlesInLua_SelectTextures",
+      "workshopId": "3395171770",
+      "zhCN": "选择状态图标的自定义纹理"
+    },
+    {
+      "modOptionsId": "MoodlesInLua",
+      "rowType": "description",
+      "source": "Workshop 3395171770 / Moodles In Lua",
+      "sourceFile": "mods/MoodlesInLua/42.20/media/lua/client/MoodlesIn.lua",
+      "sourceValue": "If new packs do not appear in the list, check if they are listed under the Moodles In Lua mod in Mod Order menu",
+      "translationKey": "UI_LaoYu_ModOptionsRow_MoodlesInLua_LoadOrder",
+      "workshopId": "3395171770",
+      "zhCN": "若新纹理包未出现在列表中，请在“模组顺序（Mod Order）”菜单中确认它们列在“脚本状态图标（Moodles In Lua）”模组下方。"
+    },
+    {
+      "modOptionsId": "WayMoreCarsOptionsID",
+      "rowType": "title",
+      "source": "Workshop 3520758551 / More Car Features",
+      "sourceFile": "mods/More Car Features + Spawn Zones Expansion/42/media/lua/client/ISClimbVehiclesFolder/ISClimbVehicle_Options.lua",
+      "sourceValue": "Climbable Vehicles - Cars:",
+      "translationKey": "UI_LaoYu_ModOptionsRow_WayMoreCars_Cars",
+      "workshopId": "3520758551",
+      "zhCN": "可攀爬车辆－汽车："
+    },
+    {
+      "modOptionsId": "WayMoreCarsOptionsID",
+      "rowType": "title",
+      "source": "Workshop 3520758551 / More Car Features",
+      "sourceFile": "mods/More Car Features + Spawn Zones Expansion/42/media/lua/client/ISClimbVehiclesFolder/ISClimbVehicle_Options.lua",
+      "sourceValue": "Climbable Vehicles - Hatches/Sunroofs:",
+      "translationKey": "UI_LaoYu_ModOptionsRow_WayMoreCars_Hatches",
+      "workshopId": "3520758551",
+      "zhCN": "可攀爬车辆－舱口／天窗："
+    },
+    {
+      "modOptionsId": "WayMoreCarsExtraOptionsID",
+      "rowType": "title",
+      "source": "Workshop 3520758551 / More Car Features debug options",
+      "sourceFile": "mods/More Car Features + Spawn Zones Expansion/42/media/lua/client/Experimental/ExperimentalModOptions.lua",
+      "sourceValue": "Launchable Vehicles - Hydraulic Cars:",
+      "translationKey": "UI_LaoYu_ModOptionsRow_WayMoreCars_Hydraulic",
+      "workshopId": "3520758551",
+      "zhCN": "可弹射车辆－液压汽车："
+    },
+    {
+      "modOptionsId": "BravoItemDetails",
+      "rowType": "description",
+      "source": "Workshop 3477237184 / Item Details",
+      "sourceFile": "mods/BravoItemDetails/42.13/media/lua/client/BravoItemDetailsConfig.lua",
+      "sourceValue": "Choose what to display in the expanded view in the inventory",
+      "translationKey": "UI_LaoYu_ModOptionsRow_BravoItemDetails_Display",
+      "workshopId": "3477237184",
+      "zhCN": "选择物品栏展开视图中要显示的内容"
+    },
+    {
+      "modOptionsId": "BravoItemDetails",
+      "rowType": "description",
+      "source": "Workshop 3477237184 / Item Details",
+      "sourceFile": "mods/BravoItemDetails/42.13/media/lua/client/BravoItemDetailsConfig.lua",
+      "sourceValue": "Sort Settings",
+      "translationKey": "UI_LaoYu_ModOptionsRow_BravoItemDetails_Sort",
+      "workshopId": "3477237184",
+      "zhCN": "排序设置"
+    }
+  ],
+  "schemaVersion": 1,
+  "titles": [
+    {
+      "modOptionsIds": [
+        "P4AddictedToWeight"
+      ],
+      "source": "Workshop 2604943386",
+      "sourceNames": [
+        "Addicted To Weight"
+      ],
+      "zhCN": "体重显示"
+    },
+    {
+      "modOptionsIds": [
+        "better-auto-mechanics"
+      ],
+      "source": "Workshop 3635856965",
+      "sourceNames": [
+        "Better Auto Mechanics"
+      ],
+      "zhCN": "更好的自动修理"
+    },
+    {
+      "modOptionsIds": [
+        "CleanUI"
+      ],
+      "source": "Workshop 3437629766",
+      "sourceNames": [
+        "Clean UI",
+        "UI_CleanUI_ModName"
+      ],
+      "zhCN": "简洁界面"
+    },
+    {
+      "modOptionsIds": [
+        "ContextMenuIcons"
+      ],
+      "source": "Workshop 3634921455",
+      "sourceNames": [
+        "Context Menu Icons"
+      ],
+      "zhCN": "右键菜单图标"
+    },
+    {
+      "modOptionsIds": [
+        "CustomMapLabels",
+        "Custom Map Labels"
+      ],
+      "source": "Workshop 3559737194",
+      "sourceNames": [
+        "CustomMapLabels",
+        "Custom Map Labels",
+        "UI_CML_PanelTitle"
+      ],
+      "zhCN": "自定义地图标签"
+    },
+    {
+      "modOptionsIds": [
+        "CyesPushDoors"
+      ],
+      "source": "Workshop 3780683663",
+      "sourceNames": [
+        "Cye's Push Doors!"
+      ],
+      "zhCN": "推门！"
+    },
+    {
+      "modOptionsIds": [
+        "P4Decoholic"
+      ],
+      "source": "Workshop 3197857648",
+      "sourceNames": [
+        "Decoholic"
+      ],
+      "zhCN": "装饰达人"
+    },
+    {
+      "modOptionsIds": [
+        "EatSmart"
+      ],
+      "source": "Workshop 3456212729",
+      "sourceNames": [
+        "Eat Smart"
+      ],
+      "zhCN": "智能进食"
+    },
+    {
+      "modOptionsIds": [
+        "ExerciseWithGearAgain"
+      ],
+      "source": "Workshop 3390760692",
+      "sourceNames": [
+        "Exercise With Gear"
+      ],
+      "zhCN": "穿戴装备锻炼"
+    },
+    {
+      "modOptionsIds": [
+        "EFKDE_GunpartTooltip"
+      ],
+      "source": "Workshop 3633421539",
+      "sourceNames": [
+        "Gunpart Tooltip",
+        "UI_GunpartTooltip_ModOptions_Title"
+      ],
+      "zhCN": "枪械配件提示"
+    },
+    {
+      "modOptionsIds": [
+        "Gunworks"
+      ],
+      "source": "Workshop 3722064198",
+      "sourceNames": [
+        "Gunworks"
+      ],
+      "zhCN": "枪械工坊"
+    },
+    {
+      "modOptionsIds": [
+        "NepHB",
+        "NepHBJ"
+      ],
+      "source": "Workshop 3438126404",
+      "sourceNames": [
+        "High Beams"
+      ],
+      "zhCN": "远光灯"
+    },
+    {
+      "modOptionsIds": [
+        "BravoItemDetails"
+      ],
+      "source": "Workshop 3477237184",
+      "sourceNames": [
+        "Item Details"
+      ],
+      "zhCN": "物品详情"
+    },
+    {
+      "modOptionsIds": [
+        "ModernStatus"
+      ],
+      "source": "Workshop 3451167732",
+      "sourceNames": [
+        "Modern Status",
+        "IGUI_ModernStatus_ModName"
+      ],
+      "zhCN": "现代状态栏"
+    },
+    {
+      "modOptionsIds": [
+        "MoodleEffectsExplained"
+      ],
+      "source": "Workshop 3747745835",
+      "sourceNames": [
+        "Moodle Effects Explained",
+        "UI_MEE_ModOptions_Title"
+      ],
+      "zhCN": "状态图标效果说明"
+    },
+    {
+      "modOptionsIds": [
+        "MoodlesInLua"
+      ],
+      "source": "Workshop 3395171770",
+      "sourceNames": [
+        "Moodles In Lua"
+      ],
+      "zhCN": "脚本状态图标"
+    },
+    {
+      "modOptionsIds": [
+        "WayMoreCarsOptionsID"
+      ],
+      "source": "Workshop 3520758551",
+      "sourceNames": [
+        "More Car Features + Spawn Zones Expansion"
+      ],
+      "zhCN": "更多车辆功能与生成区域扩展"
+    },
+    {
+      "modOptionsIds": [
+        "WayMoreCarsExtraOptionsID"
+      ],
+      "source": "Workshop 3520758551",
+      "sourceNames": [
+        "More Car Features + Spawn Zones Expansion (DOES NOT WORK OUTSIDE OF DEBUG MODE)"
+      ],
+      "zhCN": "更多车辆功能与生成区域扩展（仅调试模式可用）"
+    },
+    {
+      "modOptionsIds": [
+        "Neat_Building"
+      ],
+      "source": "Workshop 3536052310",
+      "sourceNames": [
+        "Neat Building"
+      ],
+      "zhCN": "整洁建造"
+    },
+    {
+      "modOptionsIds": [
+        "Neat_Building_AddonXP"
+      ],
+      "source": "Workshop 3540503606",
+      "sourceNames": [
+        "Neat Building - Addon XP",
+        "Neat Building - Addon XP Display"
+      ],
+      "zhCN": "整洁建造－经验显示扩展"
+    },
+    {
+      "modOptionsIds": [
+        "Neat_Crafting_Beta"
+      ],
+      "source": "Workshop 3502080466",
+      "sourceNames": [
+        "Neat Crafting"
+      ],
+      "zhCN": "整洁制作"
+    },
+    {
+      "modOptionsIds": [
+        "Neat_Crafting_AddonXP"
+      ],
+      "source": "Workshop 3540503606",
+      "sourceNames": [
+        "Neat Crafting - Addon XP",
+        "Neat Crafting - Addon XP Display"
+      ],
+      "zhCN": "整洁制作－经验显示扩展"
+    },
+    {
+      "modOptionsIds": [
+        "newmusic"
+      ],
+      "source": "Workshop 3739256725",
+      "sourceNames": [
+        "New Music"
+      ],
+      "zhCN": "新音乐"
+    },
+    {
+      "modOptionsIds": [
+        "PainSense"
+      ],
+      "source": "Workshop 3599368309",
+      "sourceNames": [
+        "Pain Sense"
+      ],
+      "zhCN": "痛觉感知"
+    },
+    {
+      "modOptionsIds": [
+        "P4PickingMeister"
+      ],
+      "source": "Workshop 3422220305",
+      "sourceNames": [
+        "Picking Meister"
+      ],
+      "zhCN": "拾取大师"
+    },
+    {
+      "modOptionsIds": [
+        "STA_PryOpen"
+      ],
+      "source": "Workshop 3579640010",
+      "sourceNames": [
+        "STA Pry Open",
+        "S T A Pry Open"
+      ],
+      "zhCN": "撬开门窗"
+    },
+    {
+      "modOptionsIds": [
+        "SandboxModOptions"
+      ],
+      "source": "Workshop 3386906181",
+      "sourceNames": [
+        "Sandbox Mod Options"
+      ],
+      "zhCN": "沙盒模组选项"
+    },
+    {
+      "modOptionsIds": [
+        "SandboxPresetSaver"
+      ],
+      "source": "Workshop 3573672999",
+      "sourceNames": [
+        "Sandbox Preset Saver"
+      ],
+      "zhCN": "沙盒预设保存器"
+    },
+    {
+      "modOptionsIds": [
+        "SeedSeasonIndicator"
+      ],
+      "source": "Workshop 3734639991",
+      "sourceNames": [
+        "Seed Season Indicator"
+      ],
+      "zhCN": "播种季节提示"
+    },
+    {
+      "modOptionsIds": [
+        "TakeABathAndShower"
+      ],
+      "source": "Workshop 3592172476",
+      "sourceNames": [
+        "Take A Bath And Shower"
+      ],
+      "zhCN": "洗澡与淋浴"
+    },
+    {
+      "modOptionsIds": [
+        "P4TidyUpMeister"
+      ],
+      "source": "Workshop 2769706949",
+      "sourceNames": [
+        "Tidy Up Meister"
+      ],
+      "zhCN": "整理大师"
+    },
+    {
+      "modOptionsIds": [
+        "TwisTonFireBetterFishing"
+      ],
+      "source": "Workshop 3570485296",
+      "sourceNames": [
+        "TwisTonFire - Better Fishing",
+        "UI_options_TTF_BetterFishing"
+      ],
+      "zhCN": "更好的钓鱼"
+    },
+    {
+      "modOptionsIds": [
+        "TTF_BetterTrapping"
+      ],
+      "source": "Workshop 3573232324",
+      "sourceNames": [
+        "TwisTonFire - Better Trapping"
+      ],
+      "zhCN": "更好的捕猎"
+    },
+    {
+      "modOptionsIds": [
+        "TwisTonFireInventory"
+      ],
+      "source": "Workshop 3498294068",
+      "sourceNames": [
+        "TwisTonFire - Inventory"
+      ],
+      "zhCN": "物品栏改进"
+    },
+    {
+      "modOptionsIds": [
+        "TTF_MapInk"
+      ],
+      "source": "Workshop 3627539752",
+      "sourceNames": [
+        "TwisTonFire - Map Improvements"
+      ],
+      "zhCN": "地图改进"
+    },
+    {
+      "modOptionsIds": [
+        "MARQUA_RESTINGMOD"
+      ],
+      "source": "Workshop 3480790670",
+      "sourceNames": [
+        "TwisTonFire - Resting"
+      ],
+      "zhCN": "休息"
+    },
+    {
+      "modOptionsIds": [
+        "VorpallySauced"
+      ],
+      "source": "Workshop 3645781559",
+      "sourceNames": [
+        "VorpallySauced"
+      ],
+      "zhCN": "武器精通系统"
+    },
+    {
+      "modOptionsIds": [
+        "XPPopups"
+      ],
+      "source": "Workshop 3646113493",
+      "sourceNames": [
+        "XP Popups"
+      ],
+      "zhCN": "经验值弹窗"
+    },
+    {
+      "modOptionsIds": [
+        "ZBBetterFPS"
+      ],
+      "source": "Workshop 3622986450",
+      "sourceNames": [
+        "Zed's Better FPS",
+        "Zed's Better FPS - B42.20"
+      ],
+      "zhCN": "帧率优化"
+    },
+    {
+      "modOptionsIds": [
+        "ZBBetterFPSB4220Fix"
+      ],
+      "source": "本地 42.20.2 修复版",
+      "sourceNames": [
+        "Zed's Better FPS - B42.20.2 Fix / 42.20.2"
+      ],
+      "zhCN": "帧率优化－42.20.2 修复版"
+    },
+    {
+      "modOptionsIds": [
+        "ZVirusVaccine42BETA"
+      ],
+      "source": "Workshop 3615135168",
+      "sourceNames": [
+        "Zombie Virus Vaccine"
+      ],
+      "zhCN": "僵尸病毒疫苗"
+    },
+    {
+      "modOptionsIds": [
+        "ZombieBuddy"
+      ],
+      "source": "Workshop 3619862853",
+      "sourceNames": [
+        "ZombieBuddy"
+      ],
+      "zhCN": "僵尸伙伴"
+    },
+    {
+      "modOptionsIds": [
+        "JB_ZombiesCantHide"
+      ],
+      "source": "Workshop 3731516424",
+      "sourceNames": [
+        "JB's Zombies Can't Hide"
+      ],
+      "zhCN": "僵尸无处藏身"
+    },
+    {
+      "modOptionsIds": [
+        "PZ_Pulse"
+      ],
+      "source": "Workshop 3753700423",
+      "sourceNames": [
+        "PZ Pulse"
+      ],
+      "zhCN": "状态仪表板"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+id=PushZombiesIntoWater
+name=Push Zombies Into Water
+description=Push a zombie from the shore into adjacent water to drown it. Changes nothing else.
+modversion=1.1.4
+versionMin=42.20

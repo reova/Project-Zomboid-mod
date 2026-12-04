@@ -1,0 +1,5 @@
+id=StableCorpseDriving
+name=Stable Corpse Driving
+description=Vehicles keep full control when running over zombie corpses at speed. Reduces the vanilla corpse-launch impulse (corpseSize), keeps normal collision and damage, never moves corpses, and stops the dashboard from flashing on minor damage.
+modversion=1.0.0
+versionMin=42.20

@@ -1,0 +1,5 @@
+id=ThrowCorpsesIntoWater
+name=Throw Corpses Into Water
+description=Automatically throws a carried corpse into adjacent water when it is dropped at the shoreline. The hidden corpse and its items remain lootable.
+modversion=1.0.0
+versionMin=42.20

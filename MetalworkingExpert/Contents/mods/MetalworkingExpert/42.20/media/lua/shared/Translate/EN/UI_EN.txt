@@ -1,0 +1,5 @@
+UI_EN = {
+    UI_trait_MetalworkingExpert = "Metalworking Expert",
+    UI_trait_MetalworkingExpertDesc = "Skilled in welding and metal fabrication.",
+}
+

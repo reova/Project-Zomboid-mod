@@ -1,0 +1,31 @@
+# Build & cache artifacts
+build/
+dist/
+.gradle/
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.zip
+*.7z
+*.rar
+
+# Backups & local staging
+backups/
+Workshop/
+WorkshopStaging/
+reports/
+validation/
+
+# Secrets & local signing credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+.env
+.env.*
+SIGNING.md
+sign*.ps1
+mcp-config.json

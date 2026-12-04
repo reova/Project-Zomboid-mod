@@ -1,0 +1,14 @@
+{
+  "UI_MPN_Notes": "My notes",
+  "UI_MPN_Original": "Mod info",
+  "UI_MPN_Edit": "Edit notes",
+  "UI_MPN_Save": "Save",
+  "UI_MPN_Cancel": "Cancel",
+  "UI_MPN_Empty": "No personal note. Click Edit notes to write one.",
+  "UI_MPN_Hint": "Search saved notes with the mod search box",
+  "UI_MPN_Draft": "Unsaved draft",
+  "UI_MPN_Saved": "Saved",
+  "UI_MPN_ReadError": "Read error; tried backup recovery",
+  "UI_MPN_SaveError": "Save failed; draft kept. Check console log.",
+  "UI_MPN_Resize": "Drag up or down to resize notes"
+}

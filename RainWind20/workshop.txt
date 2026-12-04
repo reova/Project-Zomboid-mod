@@ -1,0 +1,25 @@
+version=1
+id=3807231798
+title=雨声风声20% / Rain & Wind 20%
+description=[h1]雨声与风声20% / Rain & Wind 20%[/h1]
+description=不管小雨、大雨还是风暴，雨声和风声的音频强度均按原值乘以0.20，无雨/无风仍为0。雷声保持原样，真实天气、降雨、风力和画面不改。
+description=[h2]一次订阅，两种方式任选一种[/h2]
+description=[b]方式A：本地安装（Windows，不需要ZombieBuddy）[/b]
+description=订阅后退出游戏，打开 Steam\steamapps\workshop\content\108600\本条目数字ID\mods\RainWind20\Standalone，双击 Install.cmd。选择包含 projectzomboid.jar 的游戏目录，安装成功后正常启动游戏。
+description=[b]使用方式A时，不要在游戏模组列表中启用“雨声与风声20%（ZombieBuddy方式）”，也不需要安装ZombieBuddy。[/b]
+description=卸载：退出游戏后运行同目录的 Uninstall.cmd。取消订阅不会卸载本地加载器，请先卸载再取消订阅。
+description=[b]方式B：ZombieBuddy[/b]
+description=安装ZombieBuddy 2.x 稳定版（2.3.2+）或 3.0 Beta（3.0.0-beta1+）及其Java Agent，在游戏内启用ZombieBuddy和“雨声与风声20%（ZombieBuddy方式）”。无需运行Standalone安装器。首次按提示批准Java模组并完全重启游戏。仅订阅ZombieBuddy不能代替Java Agent安装。
+description=[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy 稳定版[/url] / [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3812624292]ZombieBuddy Beta[/url]（方式B任选其一）
+description=[h2]切换与防重复[/h2]
+description=方式A换方式B：退出游戏，先运行Uninstall.cmd，再启用ZombieBuddy版。方式B换方式A：先停用游戏中的本模组并退出游戏，再运行Install.cmd。
+description=误同时启用时，实际生效的独立加载器优先，ZombieBuddy版自动跳过声音处理；若独立加载器未生效，则由ZombieBuddy版处理。仍建议只选择一种方式。不要与旧RainMute或RainVolumeControl同用。
+description=[h2]English[/h2]
+description=One subscription includes two alternatives. A: on Windows, close the game and run mods/RainWind20/Standalone/Install.cmd inside this Workshop item. Do not enable the in-game ZombieBuddy mod entry. No ZombieBuddy required. Run Uninstall.cmd before unsubscribing; unsubscribing alone does not remove the local loader.
+description=B: install either ZombieBuddy 2.x stable (2.3.2+) or 3.0 Beta (3.0.0-beta1+), along with its Java Agent, then enable ZombieBuddy and this mod in-game. Do not run the standalone installer. To switch from A to B, uninstall A first; from B to A, disable the in-game entry first.
+description=If both are selected accidentally, a functioning standalone loader takes priority and ZombieBuddy processing is bypassed. A failed/disabled standalone loader does not block the ZombieBuddy fallback.
+description=Rain and wind audio intensity parameters are multiplied by 0.20, preserving weather-dependent variation. Thunder, actual weather and precipitation are unchanged. Build 42.20. Mod ID: RainWind20. Package version: 1.4.0.
+tags=Build 42;Sound
+description=1.4.0：不再固定最小值。每种天气的原始雨/风音频强度×0.20；例如0.1→0.02、0.5→0.10、1.0→0.20。参数比例不等同于严格的主观响度比例。已本地安装旧独立版的玩家需要重新运行Install.cmd更新游戏目录中的加载器。
+description=稳定版与Beta兼容：一个包同时支持ZombieBuddy 2.x稳定版和3.0 Beta，自动选择对应JAR，无需手动切换。请只安装一种ZombieBuddy框架。本地安装方式仍不依赖ZombieBuddy。当前发行包不附带数字签名。
+visibility=private

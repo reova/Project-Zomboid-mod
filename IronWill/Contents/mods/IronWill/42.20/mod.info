@@ -1,0 +1,5 @@
+id=IronWill
+name=Iron Will / 钢铁意志
+description=Adds one 6-point character-creation trait that completely prevents stress. Vanilla-style trait, mutually exclusive with stress-related traits.
+modversion=1.0.0
+versionMin=42.20

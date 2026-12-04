@@ -1,0 +1,14 @@
+id=RainWind20
+name=雨声风声20% / Rain & Wind 20%
+author=老余
+description=Rain and wind audio intensity parameters are multiplied by 0.20; zero stays zero. Thunder and Storm audio parameters remain unchanged. Actual weather and precipitation are unchanged. This in-game entry uses ZombieBuddy. For local installation instead, run Standalone/Install.cmd and leave this entry disabled. An active standalone loader takes priority automatically. Do not use old RainVolumeControl or RainMute.
+modversion=1.4.0
+versionMin=42.20
+require=\ZombieBuddy
+javaJarFile=media/java/client/RainWind20.jar
+javaPkgName=com.yuruichang.alwayslightrainzb
+ZBVersionMin=2.3.2
+ZBVersionMax=2.99.99
+javaJarFile2=media/java/client/RainWind20Beta.jar
+ZBVersionMin2=3.0.0-beta1
+poster=poster.png

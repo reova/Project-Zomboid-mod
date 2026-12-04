@@ -1,0 +1,21 @@
+plugins {
+    id 'java'
+    id 'io.github.zed-0xff.zb-gradle-plugin' version '1.0.3'
+}
+
+tasks.named('compileJava') { enabled = false }
+tasks.named('processResources') { enabled = false }
+tasks.named('jar') {
+    archiveFileName = providers.gradleProperty('variant').getOrElse('beta') == 'stable' ? 'ZeroVehicleCargoMass.jar' : 'ZeroVehicleCargoMass-beta.jar'
+    destinationDirectory = file('Contents/mods/ZeroVehicleCargoMass/42/media/java/shared')
+    from file('build/classes/main')
+    includeEmptyDirs = false
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    doFirst {
+        if (fileTree('build/classes/main').matching { include '**/*.class' }.isEmpty()) {
+            throw new GradleException('Run build.ps1 before signing.')
+        }
+    }
+}
+zbSigning { jarTask = 'jar' }

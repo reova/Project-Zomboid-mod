@@ -1,0 +1,120 @@
+1.2.0
+中文
+- 相邻手动房间加入实际建筑，共享建筑对象；按原有规则优先选择预设建筑，只有自建邻居时加入自建建筑，无邻居时独立登记为预设。
+- 修正只设置类型却仍创建独立建筑的登记方式，房屋显示继续采用原版处理。
+- 按手动房间追踪区域，整区删除和逐格擦除保留真实房间、门锁与已有房间状态。
+- 旧独立区域和自动重建后的手动区域重新绑定相邻建筑，保存范围格式不变。
+- 新增原版建筑登记、上层绘制判断、删除恢复、跨地图单元和失败回滚验证；更新后完全重启游戏。
+
+English
+- Adjacent manual rooms join the actual building and share its identity. Predefined neighbors take priority; player-built neighbors retain their type, and isolated areas register as predefined.
+- Corrected registration that changed the type while leaving a separate building; rendering continues to use native game behavior.
+- Tracks manual rooms individually so whole-area deletion and tile erasing preserve actual rooms, lock keys and existing room state.
+- Rebinds older standalone areas and rebuilt manual rooms to adjacent buildings; the saved bounds format remains unchanged.
+- Added native building registration, upper-floor rendering, deletion, meta-cell and rollback checks. Completely restart after updating.
+
+1.1.9
+中文
+- 采用相邻建筑登记规则：有预设邻居→预设，只有自建邻居→玩家自建，没有邻居→预设；预设优先，包含上下层。
+- 移除独立的显示判定覆盖及对应测试和说明，房屋显示沿用原版处理。
+- 载入期间待登记的自建房间参与类型判断，原版自动重建后重新判断旧区域类型。
+- 保留玩家自建类型区域的自动重建保护、存档范围和区域管理功能；更新后需完全重启游戏。
+
+English
+- Registration follows neighboring buildings: predefined takes priority, only player-built neighbors give player-built registration, and isolated areas use predefined registration. Includes upper/lower floors.
+- Removed independent visibility overrides and their tests/documentation; building rendering follows native game behavior.
+- Pending player-built rooms participate during loading, and existing areas are reclassified after automatic rebuilding.
+- Retains automatic-rebuild protection for manual player-built areas, saved bounds and area management. Completely restart after updating.
+
+1.1.4
+中文
+- 修复大字体下管理窗口说明文字越过右边界的问题。
+- 按游戏实际字宽计算窗口、标题和按钮尺寸，窄屏时自动换行与调整按钮排列。
+- 支持完整 UTF-8 字符换行和说明滚动，避免文字覆盖按钮。
+- 打开的窗口在字体、语言或画面尺寸改变后自动重新排版。
+
+English
+- Fixed manager text overflowing the window at larger font sizes.
+- Uses measured game text widths for the window, title and buttons; wraps text and adapts button rows on narrower screens.
+- Preserves UTF-8 characters and supports scrolling descriptions without covering controls.
+- Reflows an open window after font, language or viewport changes.
+
+1.1.3
+中文
+- 修复 1.1.2 仅靠原生绘制钩子造成区域不显示的回退。
+- 增加窗口、UI 绘制前和每帧事件的标记补刷，继续使用去重队列。
+- 按时间戳识别对象池复用的标记，避免清除其他调用方的新标记。
+- 验证区域记录到实际原生标记提交的完整路径，并增加显示提交状态日志。
+
+English
+- Fixed the 1.1.2 display regression caused by relying only on a native drawing hook.
+- Added window, pre-UI and per-frame bridge refreshes while retaining deduplicated markers.
+- Protects recycled pooled markers that now belong to other callers.
+- Tests the complete area-record-to-native-submission path and logs overlay submission status.
+
+1.1.2
+中文
+- 修复显示手动区域时绿色高亮闪烁的问题，高亮改为在世界绘制前刷新。
+- 与窗口刷新频率解耦，保持固定透明度，避免同一区域重复叠加。
+- 隐藏和关闭时清除本模组高亮，保留其他模组及系统标记。
+- 增加 UI 时钟较慢时的连续 300 帧原版高亮队列验证。
+
+English
+- Fixed flickering manual-area highlights by refreshing them before world highlight rendering.
+- Decoupled overlays from UI refresh timing; uses constant opacity without duplicate stacking.
+- Hiding or closing removes only this mod's highlights, preserving other markers.
+- Added 300-frame native highlight-queue tests with a slower UI clock.
+
+1.1.1
+中文
+- 修复房间创建后，游戏对象列表不支持迭代而造成操作失败、区域记录缺失的问题。
+- 将编号整理和格子刷新纳入完整事务；后处理失败也会回滚，避免留下未登记房间。
+- 管理窗口及读档时可恢复仍存在的本模组遗漏房间，不接管系统房间。
+- 增加真实游戏列表与事务故障注入测试，并在异常日志中保留调用堆栈。
+
+English
+- Fixed post-creation failures caused by iterating the game's non-iterable object list, which left rooms without area records.
+- Room-ID maintenance and square refresh are now inside the transaction and roll back on failure.
+- Loading and opening the manager recover surviving untracked rooms owned exclusively by this mod; automatic rooms are excluded.
+- Added real game-list and transaction fault-injection tests, plus exception stack traces.
+
+1.1.0
+中文
+- 新增 B42 JSON 中英文翻译资源，界面随游戏语言自动切换。
+- 新增区域管理窗口，显示当前层周围 80 格内的手动区域，排除系统房间。
+- 新增整区删除与逐格擦除，支持保存不规则范围和重新框选擦除后的空格。
+- 点击窗口、隐藏范围或关闭窗口时保护地面；换层、右键或 Esc 可停止编辑。
+- 保留旧版区域记录，新增随机擦除、原版翻译解析和管理窗口测试。
+
+English
+- Added B42 Chinese/English JSON translations following the game language.
+- Added a manager showing manual areas within 80 tiles on the current floor, excluding automatic rooms.
+- Added whole-area deletion and a single-tile eraser; irregular shapes persist and erased gaps can be selected again.
+- UI clicks cannot delete ground behind the window. Hiding, closing, changing floors, right-clicking or Esc stops editing.
+- Preserves older records; adds randomized eraser, native translation and manager lifecycle tests.
+
+1.0.1
+中文
+- 修复 B42 客户端脚本早于建筑组件加载时，右键菜单因初始化错误而消失的问题。
+- 框选组件改为点击菜单后初始化，新增加载顺序、菜单注册和菜单操作回归验证。
+
+English
+- Fixed the missing context menu when B42 client scripts load before the building classes.
+- Defers selection cursor initialization until the menu action is chosen; adds load-order and context-menu regression checks.
+
+1.0.0
+中文
+- 新增按住左键拖动的矩形室内区域框选工具。
+- 将区域内无房间的格子注册为原版房间，不要求封闭墙窗或屋顶。
+- 保留原有房间；支持存档重载、按位置删除和撤销最近框选。
+- 限制当前楼层、已加载格子和区域大小；重叠区域会拒绝。
+- 提供中英界面、模组图标及创意工坊封面。
+- 当前仅支持 B42.20.4+ 单人模式，需要 ZombieBuddy Java 运行时。
+
+English
+- Added a rectangular indoor-area tool using left-button drag selection.
+- Registers native rooms on tiles without an existing room; enclosed walls, windows and roofs are not required.
+- Preserves existing rooms and restores selections from saves; supports removal and undo.
+- Enforces floor, loaded-tile and size limits and rejects overlapping selections.
+- Includes Chinese/English UI, mod artwork and a Workshop cover.
+- B42.20.4+ single player only; requires the ZombieBuddy Java runtime.

@@ -1,0 +1,7 @@
+name=自动门机补充汉化与快捷遥控
+id=自动门机补充汉化与快捷遥控
+description=为“自动门机”补充菜单与运行提示汉化，并允许把一个已配对的远程遥控器设为快捷遥控器，通过可配置按键开关门。不覆盖“统一模组汉化”已有的物品、配方和物品提示译文。
+modversion=1.0.0
+versionMin=42.20
+require=AutoGateMotor
+loadModBefore=B42ModTrans_CN

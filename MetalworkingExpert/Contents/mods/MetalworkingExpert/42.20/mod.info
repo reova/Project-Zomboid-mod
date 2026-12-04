@@ -1,0 +1,6 @@
+id=MetalworkingExpert
+name=Metalworking Expert / 金工专家
+description=Adds one 4-point character-creation trait that grants +1 Metalworking and the standard native XP boost for that starting level. No recipes, items, other skills, or runtime effects.
+modversion=1.0.0
+versionMin=42.20
+

@@ -1,0 +1,113 @@
+plugins {
+    id 'java'
+    id 'io.github.zed-0xff.zb-gradle-plugin' version '1.0.3'
+}
+
+repositories {
+    mavenCentral()
+}
+
+// Keep compiled outputs off a cloud filesystem when a local cache is supplied.
+if (providers.gradleProperty('zbBuildDir').isPresent()) {
+    layout.buildDirectory = file(providers.gradleProperty('zbBuildDir').get())
+}
+
+def gameDir = providers.gradleProperty('gameDir').getOrElse('E:/Steam/steamapps/common/ProjectZomboid')
+def workshopRoot = providers.gradleProperty('zbWorkshopRoot').getOrElse('')
+def zombieBuddyJar = file(providers.gradleProperty('zbJar').getOrElse("$gameDir/ZombieBuddy.jar"))
+def projectZomboidJar = file(providers.gradleProperty('projectZomboidJar').getOrElse("$gameDir/projectzomboid.jar"))
+def modLibs = file('Contents/mods/ZombieBuddyCN/libs')
+def generatedFonts = file('build/generated/fonts')
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+}
+
+sourceSets {
+    main {
+        java.srcDirs = ['java/src/main/java', 'build/generated/java']
+    }
+    test {
+        java.srcDirs = ['java/src/test/java']
+    }
+}
+
+dependencies {
+    compileOnly files(zombieBuddyJar, projectZomboidJar)
+    testImplementation files(zombieBuddyJar, projectZomboidJar)
+}
+
+tasks.register('generateStrings', Exec) {
+    group = 'build'
+    commandLine 'python', file('tools/generate_strings.py'), rootDir
+    inputs.file('translations/zh_cn.json')
+    outputs.file('build/generated/java/cn/zbcn/agent/Strings.java')
+}
+
+tasks.register('generateFont', Exec) {
+    group = 'build'
+    commandLine 'python', file('tools/make_font.py'), rootDir
+    inputs.dir('translations')
+    outputs.file("$generatedFonts/NotoSansSC-subset.ttf")
+}
+
+tasks.named('compileJava') {
+    dependsOn 'generateStrings'
+}
+
+jar {
+    dependsOn 'generateStrings', 'generateFont'
+    archiveFileName = 'ZombieBuddyCN.jar'
+    destinationDirectory = modLibs
+    from sourceSets.main.output
+    from(generatedFonts) {
+        include 'NotoSansSC-subset.ttf'
+        into 'fonts'
+    }
+    manifest {
+        attributes(
+                'Manifest-Version': '1.0',
+                'Implementation-Title': 'ZombieBuddyCN',
+                'Implementation-Version': '1.1.2',
+                'ZB-Preload': 'true',
+                'Premain-Class': 'cn.zbcn.agent.AgentMain',
+                'Can-Retransform-Classes': 'true'
+        )
+    }
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+zbSigning {
+    jarTask = 'jar'
+}
+
+compileTestJava {
+    dependsOn 'compileJava'
+    options.compilerArgs += ['--add-modules', 'jdk.attach']
+}
+
+processTestResources {
+    dependsOn 'generateFont'
+    from(generatedFonts) {
+        include 'NotoSansSC-subset.ttf'
+        into 'fonts'
+    }
+}
+
+tasks.register('runTests', JavaExec) {
+    group = 'verification'
+    dependsOn 'compileTestJava', 'signJarZBS'
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'cn.zbcn.tests.TestRunner'
+    jvmArgs '-ea', '-Djdk.attach.allowAttachSelf=true',
+            "-Djava.library.path=${file(gameDir).absolutePath}",
+            '--add-modules', 'jdk.attach'
+    args projectDir.absolutePath, zombieBuddyJar.absolutePath, projectZomboidJar.absolutePath, workshopRoot
+}

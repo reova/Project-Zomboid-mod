@@ -1,0 +1,433 @@
+VERSION = 1,
+
+option GoMSpawnRates.Mult_AssaultRifle {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesWeapons,
+    translation = GoMSpawnRates_Mult_AssaultRifle,
+}
+
+option GoMSpawnRates.Mult_BattleRifle {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesWeapons,
+    translation = GoMSpawnRates_Mult_BattleRifle,
+}
+
+option GoMSpawnRates.Mult_BoltRifle {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesWeapons,
+    translation = GoMSpawnRates_Mult_BoltRifle,
+}
+
+option GoMSpawnRates.Mult_SemiAutoRifle {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesWeapons,
+    translation = GoMSpawnRates_Mult_SemiAutoRifle,
+}
+
+option GoMSpawnRates.Mult_LeverRifle {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesWeapons,
+    translation = GoMSpawnRates_Mult_LeverRifle,
+}
+
+option GoMSpawnRates.Mult_LMG {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesWeapons,
+    translation = GoMSpawnRates_Mult_LMG,
+}
+
+option GoMSpawnRates.Mult_Pistol {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesWeapons,
+    translation = GoMSpawnRates_Mult_Pistol,
+}
+
+option GoMSpawnRates.Mult_Revolver {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesWeapons,
+    translation = GoMSpawnRates_Mult_Revolver,
+}
+
+option GoMSpawnRates.Mult_Shotgun {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesWeapons,
+    translation = GoMSpawnRates_Mult_Shotgun,
+}
+
+option GoMSpawnRates.Mult_SMG {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesWeapons,
+    translation = GoMSpawnRates_Mult_SMG,
+}
+
+option GoMSpawnRates.Mult_Launcher {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesWeapons,
+    translation = GoMSpawnRates_Mult_Launcher,
+}
+
+option GoMSpawnRates.Mult_Melee {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesWeapons,
+    translation = GoMSpawnRates_Mult_Melee,
+}
+
+option GoMSpawnRates.Mult_MuzzleDevices {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAttachments,
+    translation = GoMSpawnRates_Mult_MuzzleDevices,
+}
+
+option GoMSpawnRates.Mult_Suppressors {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAttachments,
+    translation = GoMSpawnRates_Mult_Suppressors,
+}
+
+option GoMSpawnRates.Mult_ReflexSights {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAttachments,
+    translation = GoMSpawnRates_Mult_ReflexSights,
+}
+
+option GoMSpawnRates.Mult_LowPowerScopes {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAttachments,
+    translation = GoMSpawnRates_Mult_LowPowerScopes,
+}
+
+option GoMSpawnRates.Mult_HighPowerScopes {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAttachments,
+    translation = GoMSpawnRates_Mult_HighPowerScopes,
+}
+
+option GoMSpawnRates.Mult_Rails {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAttachments,
+    translation = GoMSpawnRates_Mult_Rails,
+}
+
+option GoMSpawnRates.Mult_Bipods {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAttachments,
+    translation = GoMSpawnRates_Mult_Bipods,
+}
+
+option GoMSpawnRates.Mult_Shellholder {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAttachments,
+    translation = GoMSpawnRates_Mult_Shellholder,
+}
+
+option GoMSpawnRates.Mult_Foregrips {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAttachments,
+    translation = GoMSpawnRates_Mult_Foregrips,
+}
+
+option GoMSpawnRates.Mult_Pointers {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAttachments,
+    translation = GoMSpawnRates_Mult_Pointers,
+}
+
+option GoMSpawnRates.Mult_CustomStocks {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAttachments,
+    translation = GoMSpawnRates_Mult_CustomStocks,
+}
+
+option GoMSpawnRates.Mult_Slings {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAttachments,
+    translation = GoMSpawnRates_Mult_Slings,
+}
+
+option GoMSpawnRates.Mult_AttachedMagazines {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAttachments,
+    translation = GoMSpawnRates_Mult_AttachedMagazines,
+}
+
+option GoMSpawnRates.Mult_AttachedLargeMagazines {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAttachments,
+    translation = GoMSpawnRates_Mult_AttachedLargeMagazines,
+}
+
+option GoMSpawnRates.Mult_Ammo_9x19 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_9x19,
+}
+
+option GoMSpawnRates.Mult_Ammo_38 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_38,
+}
+
+option GoMSpawnRates.Mult_Ammo_45 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_45,
+}
+
+option GoMSpawnRates.Mult_Ammo_357 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_357,
+}
+
+option GoMSpawnRates.Mult_Ammo_44 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_44,
+}
+
+option GoMSpawnRates.Mult_Ammo_308 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_308,
+}
+
+option GoMSpawnRates.Mult_Ammo_762x51 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_762x51,
+}
+
+option GoMSpawnRates.Mult_Ammo_223 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_223,
+}
+
+option GoMSpawnRates.Mult_Ammo_556x45 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_556x45,
+}
+
+option GoMSpawnRates.Mult_Ammo_3030 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_3030,
+}
+
+option GoMSpawnRates.Mult_Ammo_12G_Buckshot {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_12G_Buckshot,
+}
+
+option GoMSpawnRates.Mult_Ammo_12G_Slug {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_12G_Slug,
+}
+
+option GoMSpawnRates.Mult_Ammo_40mm_Buckshot {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_40mm_Buckshot,
+}
+
+option GoMSpawnRates.Mult_Ammo_40mm_HE {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_40mm_HE,
+}
+
+option GoMSpawnRates.Mult_Ammo_40mm_Incendiary {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_40mm_Incendiary,
+}
+
+option GoMSpawnRates.Mult_Ammo_50 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_50,
+}
+
+option GoMSpawnRates.Mult_Ammo_4570 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_4570,
+}
+
+option GoMSpawnRates.Mult_Ammo_762x39 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_762x39,
+}
+
+option GoMSpawnRates.Mult_Ammo_9x39 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_9x39,
+}
+
+option GoMSpawnRates.Mult_Ammo_545x39 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_545x39,
+}
+
+option GoMSpawnRates.Mult_Ammo_762x54 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_762x54,
+}
+
+option GoMSpawnRates.Mult_Ammo_3006 {
+    type = double,
+    min = 0,
+    max = 10,
+    default = 1,
+    page = GoMSpawnRatesAmmo,
+    translation = GoMSpawnRates_Mult_Ammo_3006,
+}

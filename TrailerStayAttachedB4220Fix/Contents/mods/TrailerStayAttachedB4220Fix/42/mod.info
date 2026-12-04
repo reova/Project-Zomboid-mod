@@ -1,0 +1,5 @@
+id=TrailerStayAttachedB4220Fix
+name=Trailer Stay Attached - Build 42.20 Fix
+description=Fixes Build 42.20 trailer issues: trailers no longer detach when the towing vehicle collides with zombies, obstacles or buildings, and trailers flung into the air while driving are snapped back onto the hitch. Manual detach and the tipped-over trailer detach still work as vanilla.
+modversion=1.3.2
+versionMin=42.20

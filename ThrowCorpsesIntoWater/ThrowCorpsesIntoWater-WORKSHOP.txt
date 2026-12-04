@@ -1,0 +1,61 @@
+[h1]尸体扔进水里 / Throw Corpses Into Water[/h1]
+
+[b]把岸边的尸体沉入水下，同时保留全部战利品。[/b]
+
+搬运尸体来到岸边，并把尸体放到与水面相邻的岸边格。尸体会自动落入水格并产生水花。
+
+[h2]功能[/h2]
+[list]
+[*]水面不会显示尸体。
+[*]尸体并未删除，而是实际保留在水格中。
+[*]尸体内的衣物及物品全部保留。
+[*]可从岸边地面物品栏正常查看和拿取尸体物品。
+[*]仅处理玩家刚刚放下的搬运尸体。
+[*]支持单人及多人游戏。
+[*]可添加到现有存档，无前置模组。
+[/list]
+
+[h2]使用方法[/h2]
+[olist]
+[*]搬起一具尸体。
+[*]走到河流、湖泊或其他水面边缘。
+[*]让尸体放下的位置与水格相邻。
+[*]放下尸体。
+[/olist]
+
+[h2]模组信息[/h2]
+[b]Mod ID:[/b] ThrowCorpsesIntoWater
+[b]Version:[/b] 1.0.0
+[b]Game Version:[/b] Build 42.20+
+
+[hr][/hr]
+
+[h1]Throw Corpses Into Water[/h1]
+
+[b]Sink shoreline corpses without destroying their loot.[/b]
+
+Carry a corpse to the shore and drop it on a land tile adjacent to water. The corpse is automatically moved into the water with a splash.
+
+[h2]Features[/h2]
+[list]
+[*]The corpse is not rendered on the water surface.
+[*]The corpse still physically exists in the water tile.
+[*]All clothing and carried items are preserved.
+[*]Loot remains accessible through the ground inventory panel from the shore.
+[*]Only corpses just dropped by a player are affected.
+[*]Single-player and multiplayer support.
+[*]Safe to add to an existing save; no dependencies.
+[/list]
+
+[h2]How to Use[/h2]
+[olist]
+[*]Pick up and carry a corpse.
+[*]Walk to the edge of a river, lake, or other water surface.
+[*]Position the corpse so its landing tile is adjacent to water.
+[*]Drop the corpse.
+[/olist]
+
+[h2]Mod Information[/h2]
+[b]Mod ID:[/b] ThrowCorpsesIntoWater
+[b]Version:[/b] 1.0.0
+[b]Game Version:[/b] Build 42.20+

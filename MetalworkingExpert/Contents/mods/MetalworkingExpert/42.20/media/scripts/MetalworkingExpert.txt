@@ -1,0 +1,14 @@
+module MetalworkingExpert
+{
+    character_trait_definition MetalworkingExpert:metalworkingexpert
+    {
+        IsProfessionTrait = false,
+        DisabledInMultiplayer = false,
+        CharacterTrait = MetalworkingExpert:metalworkingexpert,
+        Cost = 4,
+        UIName = UI_trait_MetalworkingExpert,
+        UIDescription = UI_trait_MetalworkingExpertDesc,
+        XPBoosts = MetalWelding=1,
+    }
+}
+

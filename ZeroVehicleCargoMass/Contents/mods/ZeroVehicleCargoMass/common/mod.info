@@ -1,0 +1,13 @@
+id=ZeroVehicleCargoMass
+name=Zero Vehicle Cargo Mass / 车辆货物零载重
+author=老余
+description=Keeps every vehicle container's normal capacity and used-weight limits, but excludes all container cargo from the vehicle's physical mass. Installed vehicle parts still contribute their normal weight.
+modversion=1.1.1
+versionMin=42.20
+require=\ZombieBuddy
+javaJarFile=../42/media/java/shared/ZeroVehicleCargoMass.jar
+javaPkgName=com.yuruichang.zerovehiclecargomass
+ZBVersionMin=2.3.2
+ZBVersionMax=2.999.999
+javaJarFile1=../42/media/java/shared/ZeroVehicleCargoMass-beta.jar
+ZBVersionMin1=3.0.0-beta1

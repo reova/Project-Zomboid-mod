@@ -1,0 +1,31 @@
+plugins {
+    id 'java'
+}
+
+tasks.named('compileJava') {
+    enabled = false
+}
+
+tasks.named('processResources') {
+    enabled = false
+}
+
+tasks.named('jar') {
+    archiveFileName = 'RainWind20Beta.jar'
+    destinationDirectory = file(
+        'Contents/mods/RainWind20/42/media/java/client'
+    )
+    from file('build/classes/main')
+    includeEmptyDirs = false
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+
+    doFirst {
+        if (fileTree('build/classes/main').matching { include '**/*.class' }.isEmpty()) {
+            throw new GradleException(
+                'No compiled classes found. Run build.ps1 so javac completes before signing.'
+            )
+        }
+    }
+}
+

@@ -1,0 +1,8 @@
+id=GoMSpawnRatesGunsOfMarz
+name=GoM 刷新率扩展（新版主体） / GoM Spawn Rate Extension (New GoM)
+description=Spawn-rate multipliers for the new Guns of Marz (Mod ID GunsOfMarz). Supports the new item spawners, bundled magazines/ammo, optional attached parts and vanilla replacements. Default 1 preserves GoM behavior; 0 disables a category; maximum 10. Existing generated loot is not retroactively changed. / 面向新版 Guns of Marz（Mod ID GunsOfMarz）的分类刷新倍率扩展，适配新版物品生成器、随枪弹匣与弹药、可选随枪附件和原版物品替换。默认 1 保持 GoM 原行为，0 禁刷，最高 10；不会追溯修改已经生成的战利品。
+modversion=2.0.0
+versionMin=42.16
+require=GunsOfMarz
+loadModAfter=GunsOfMarz
+incompatible=GoMSpawnRates,MarzGuns

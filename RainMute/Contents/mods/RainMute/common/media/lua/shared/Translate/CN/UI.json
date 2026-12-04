@@ -1,0 +1,7 @@
+{
+  "UI_RainMute_Title": "雨声静音",
+  "UI_RainMute_RainMode": "雨声模式",
+  "UI_RainMute_RainMode_Tooltip": "选择雨声模式。只改变雨声，不影响天气玩法、画面、雷声、风声、鸟叫或其他环境音。",
+  "UI_RainMute_Original": "原始雨声",
+  "UI_RainMute_Muted": "静音雨声"
+}

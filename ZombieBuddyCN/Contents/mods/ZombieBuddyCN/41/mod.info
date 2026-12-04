@@ -1,0 +1,10 @@
+name=ZombieBuddyCN
+id=ZombieBuddyCN
+author=老余
+description=ZombieBuddy 2.3.4 / 3.0 Beta 简体中文汉化：设置、Java 模组审批界面与左上角水印。两个框架版本二选一。
+modversion=1.1.2
+require=ZombieBuddy
+javaJarFile=../libs/ZombieBuddyCN.jar
+javaPkgName=cn.zbcn
+javaPreload=true
+ZBVersionMin=2.3.4

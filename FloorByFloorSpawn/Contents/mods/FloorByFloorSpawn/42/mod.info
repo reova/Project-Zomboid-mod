@@ -1,0 +1,5 @@
+id=FloorByFloorSpawn
+name=Floor by Floor Spawn
+description=Floors populate in a five-floor window centered on each player's actual floor: current, two above, and two below. Works both upward and downward without whole-tower chain reactions or distant sight triggers.
+modversion=1.1.0
+versionMin=42.20

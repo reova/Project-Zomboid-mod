@@ -1,0 +1,6 @@
+id=AdvancedSoundCNB4220
+name=高级声音设置汉化
+description=使用游戏原生翻译资源，汉化 Build 42.20“声音 → 高级”中的本体及模组声音分类与选项；保留已有中文译名，不修改声音和音量数据。
+modversion=1.7.0
+versionMin=42.20
+loadModBefore=B42Trans_CN

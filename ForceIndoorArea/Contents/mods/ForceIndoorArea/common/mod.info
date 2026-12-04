@@ -1,0 +1,7 @@
+id=ForceIndoorArea
+name=Force Indoor Area / 强制室内区域
+author=老余
+poster=poster.png
+icon=icon.png
+description=手动框选并强制标记室内区域。B42 单人模式，需要 ZombieBuddy。
+modversion=1.2.0

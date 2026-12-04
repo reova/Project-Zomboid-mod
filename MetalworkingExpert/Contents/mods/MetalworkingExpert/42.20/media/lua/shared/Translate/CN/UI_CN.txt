@@ -1,0 +1,5 @@
+UI_CN = {
+    UI_trait_MetalworkingExpert = "金工专家",
+    UI_trait_MetalworkingExpertDesc = "熟悉焊接与金属加工技术。",
+}
+

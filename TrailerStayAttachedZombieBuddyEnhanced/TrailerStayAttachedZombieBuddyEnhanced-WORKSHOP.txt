@@ -1,0 +1,101 @@
+[h1]Trailer Stay Attached - ZombieBuddy Enhanced[/h1]
+
+[b]这是独立的 ZombieBuddy 增强版，不会覆盖原来的纯 Lua 版本。[/b]
+
+[h1]重要：必须安装 ZombieBuddy[/h1]
+
+[b]本 Mod 包含 Java 补丁，无法作为普通 Lua Mod 单独运行。只在 Steam 创意工坊订阅 ZombieBuddy 仍然不够，必须另外从 ZombieBuddy 官方 GitHub 下载并运行安装程序，把 ZombieBuddy Java Agent 安装到游戏启动方式中。[/b]
+
+[list]
+[*]订阅并启用 ZombieBuddy：
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy Steam 创意工坊页面[/url]
+[*]完全关闭 Project Zomboid。
+[*]从官方 GitHub 下载 Windows 安装程序：
+[url=https://github.com/zed-0xff/ZombieBuddy/releases/tag/windows_installer]ZombieBuddy Windows Installer[/url]
+[*]运行安装程序，选择你实际使用的游戏启动方式并完成安装。
+[*]启动游戏，启用 ZombieBuddy 和本 Mod；首次出现 Java Mod 批准窗口时，确认名称与来源后批准本 Mod。
+[/list]
+
+[b]如果没有完成 GitHub 安装程序这一步，本 Mod 的 Java 物理补丁不会加载，功能也不会生效。请只从上面的 ZombieBuddy 官方 GitHub 链接下载安装程序。[/b]
+
+macOS/Linux 用户没有 Windows 安装程序，需要按照 ZombieBuddy 官方 GitHub 文档进行手动安装。
+
+[h2]功能[/h2]
+[list]
+[*]直接在 Java/Bullet 约束层阻止碰撞冲击脱钩。
+[*]把原版约 ±90° 的拖车折叠范围限制到安全的 ±45°，防止倒车时拖车与主车重叠。
+[*]消除重叠造成的低速持续抖动和稍快倒车时甩飞。
+[*]碰撞造成的瞬间倾斜拥有 500ms 容错，真正翻覆后仍会按原版脱离。
+[*]手动解挂、挂接操作、车辆数据、货物和存档保持原版。
+[/list]
+
+[h2]1.0.1 更新[/h2]
+挂接完成后的水平角 ERP 现在每个物理约束只设置一次；仅在原生写入失败时重试，消除了主车和拖车每帧重复调用 Bullet 接口的性能隐患。
+
+[h2]1.0.2 签名[/h2]
+历史版本曾提供 ZBS 签名；当前发布包已按作者要求移除签名，需要 ZombieBuddy 允许加载未签名 Mod。
+
+[h2]1.1.1 稳定版与 Beta 双版本兼容[/h2]
+同一 Mod 同时支持 ZombieBuddy 稳定版与 Beta，由框架按版本自动选择对应补丁，无需手动切换 Mod。当前两份 Java JAR 均不带签名。已验证稳定版 2.3.4 与测试版 3.0.0-beta1；保留原有功能及性能优化。
+
+[h2]1.0.3 作者信息[/h2]
+Mod 作者：老余。ZombieBuddy 的可信作者栏由其官方签名作者名单控制，在官方登记完成前可能显示作者 SteamID64。
+
+[h2]其他要求[/h2]
+[list]
+[*]Project Zomboid Build 42.20+
+[*]ZombieBuddy 稳定版 2.x（最低 2.3.2，已验证 2.3.4），或测试版 3.0.0-beta1
+[*]首次加载时需要批准本 Mod 的 Java 代码。
+[/list]
+
+[b]测试增强版时请禁用旧的 TrailerStayAttachedB4220Fix，避免旧版 Lua 物理补偿同时运行。[/b]
+
+[hr][/hr]
+
+[h1]English[/h1]
+
+An independent ZombieBuddy-powered edition. It does not overwrite the original Lua mod.
+
+[h1]IMPORTANT: ZombieBuddy must be installed[/h1]
+
+[b]This mod contains Java patches and cannot run as an ordinary standalone Lua mod. Subscribing to ZombieBuddy on Steam Workshop is not enough. You must also download and run the separate installer from ZombieBuddy's official GitHub page so its Java Agent is added to the game launch mode you use.[/b]
+
+[list]
+[*]Subscribe to and enable ZombieBuddy:
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy on Steam Workshop[/url]
+[*]Close Project Zomboid completely.
+[*]Download the official Windows installer separately from GitHub:
+[url=https://github.com/zed-0xff/ZombieBuddy/releases/tag/windows_installer]ZombieBuddy Windows Installer[/url]
+[*]Run the installer and select the Project Zomboid launch mode you actually use.
+[*]Start the game, enable ZombieBuddy and this mod, then approve this Java mod when ZombieBuddy displays the first-load approval window.
+[/list]
+
+[b]Without the separate GitHub installer step, this mod's Java physics patches will not load and the mod will not work. Download the installer only from the official ZombieBuddy GitHub link above.[/b]
+
+macOS/Linux users must follow ZombieBuddy's official manual installation documentation because the linked installer is for Windows.
+
+[list]
+[*]Blocks collision-impulse detachment directly in the Java/Bullet constraint callback.
+[*]Reduces the vanilla trailer articulation range from about ±90° to a safe ±45°, stopping a reversing trailer before its body overlaps the towing vehicle.
+[*]Prevents the overlap-driven low-speed jitter and higher-speed trailer fling.
+[*]Debounces brief collision-induced tilt for 500ms while preserving genuine rollover detachment.
+[*]Preserves manual detach, normal attachment commands, vehicle data, cargo, and saves.
+[/list]
+
+[h2]1.0.1 Update[/h2]
+Final yaw ERP is now written only once per physics constraint and retried only after a failed native write, eliminating redundant per-frame Bullet calls from both vehicles.
+
+[h2]1.0.2 Signing[/h2]
+Earlier releases included ZBS signatures. The current release is unsigned at the author's request and requires ZombieBuddy to permit unsigned mods.
+
+[h2]1.1.1 Stable and Beta Compatibility[/h2]
+One mod now includes stable and Beta JARs, both unsigned. ZombieBuddy automatically selects the matching patch; no manual mod switching is needed. Verified with stable 2.3.4 and Beta 3.0.0-beta1, preserving existing features and performance improvements.
+
+[h2]1.0.3 Author Metadata[/h2]
+Mod author: 老余. ZombieBuddy's trusted-author label is controlled by its official signed authors list and may show the SteamID64 until registration is accepted.
+
+Also requires Project Zomboid Build 42.20+ and ZombieBuddy stable 2.x (minimum 2.3.2, tested 2.3.4) or Beta 3.0.0-beta1. Disable the old TrailerStayAttachedB4220Fix while testing this enhanced edition so its Lua physics workarounds do not run at the same time.
+
+[b]Mod ID:[/b] TrailerStayAttachedZombieBuddyEnhanced
+[b]Author:[/b] 老余
+[b]Version:[/b] 1.1.1

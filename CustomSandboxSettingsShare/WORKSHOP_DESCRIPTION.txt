@@ -1,0 +1,13 @@
+自定义沙盒设置一键分享 / One-Click Custom Sandbox Settings Share
+
+在 Build 42.20+ 的自定义沙盒设置页面加入“导出 / 导入”按钮。
+
+导出会把当前全部沙盒设置（包括 Mod 添加的设置）生成为一串带完整性校验的文本并复制到剪贴板。其他玩家粘贴后即可一键导入。
+
+兼容不同 Mod 列表：接收者本地不存在的 Mod 沙盒选项会自动跳过，不会报错，也不会影响其余设置。类型不匹配、非法值同样逐项跳过；接收者额外拥有的设置保持原值。
+
+---
+
+Adds Export / Import buttons to the Build 42.20+ custom sandbox screen.
+
+Export generates a checksummed copyable string containing all current sandbox options, including Mod-added options. Import applies every locally available option and safely skips settings from Mods that are not installed, type mismatches, and invalid values. Extra local options keep their current values.

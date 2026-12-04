@@ -1,0 +1,14 @@
+{
+  "UI_MPN_Notes": "个人备注",
+  "UI_MPN_Original": "模组说明",
+  "UI_MPN_Edit": "编辑备注",
+  "UI_MPN_Save": "保存",
+  "UI_MPN_Cancel": "取消",
+  "UI_MPN_Empty": "暂无个人备注，点击编辑备注填写。",
+  "UI_MPN_Hint": "保存后可用左侧搜索框查找关键词",
+  "UI_MPN_Draft": "草稿未保存",
+  "UI_MPN_Saved": "已保存",
+  "UI_MPN_ReadError": "读取异常，已尝试恢复备份",
+  "UI_MPN_SaveError": "保存失败，草稿已保留；请查看日志",
+  "UI_MPN_Resize": "上下拖动调整备注区域高度"
+}

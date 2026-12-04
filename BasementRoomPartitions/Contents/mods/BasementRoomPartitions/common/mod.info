@@ -1,0 +1,16 @@
+id=BasementRoomPartitions
+name=地下室隔墙自动分房补丁 / Basement Auto Room Divider
+author=老余
+poster=poster.png
+icon=icon.png
+description=在地下室里修建隔墙后自动划分房间，拆开通路后自动合并。必需前置：APAROSA Basement Building（aparosa_BasementDig）与 ZombieBuddy 2.3.4（2.x）或 3.0.0（含 beta1，任选一个版本并安装运行时）。支持原版与建筑工艺墙体；建筑工艺不是必需前置。启用后请完全重启游戏。
+modversion=1.0.2
+versionMin=42.20.4
+require=\aparosa_BasementDig,\ZombieBuddy
+javaJarFile=../42/media/java/shared/BasementRoomPartitions-zb2.jar
+javaPkgName=local.basementrooms
+ZBVersionMin=2.3.4
+ZBVersionMax=2.999.999
+javaJarFile1=../42/media/java/shared/BasementRoomPartitions-zb3.jar
+ZBVersionMin1=3.0.0-beta1
+ZBVersionMax1=3.999.999

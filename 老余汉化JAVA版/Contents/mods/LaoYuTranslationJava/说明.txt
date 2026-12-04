@@ -1,0 +1,18 @@
+老余汉化JAVA版 1.24.0
+专门为需要 Java 批准的模组提供简体中文汉化。
+支持 Project Viewpoint 0.1.7 的首次设置向导、独立设置、游戏菜单和设置。
+支持 PZ_Optimization d1bbdcf 的统一设置页、问题排查、提示和性能浮层。
+支持 Viewpoint - Advanced Throwables 1.4.0 的个人选项、沙盒与调试显示。
+支持 Viewpoint QOL 的模组选项、独立菜单、拾取与急救提示。
+支持 Viewpoint Tile Fix 的屋顶修复与检查设置、Construction 1P Viewpoint 的建造设置和提示。
+支持 Viewpoint 第三人称相机的独立设置与手柄菜单、Source风格移动的设置和浮层、跑酷的按键、沙盒、技能、职业和通知。
+支持 Project Viewpoint: Recoil & ADS 的开镜、后坐力、瞄具、归零与校准界面。
+支持 Immersive Driving（沉浸式驾驶）的选项页，以及 True Weathers & Lighting（真实天气与光照）的天气页、光照页和雨刮器提示。
+支持 Viewpoint Interface 的交互、背包、装备、合成、建造、健康、技能、角色、车辆和管理界面。
+支持 Viewpoint - 3D RVs（含 Dale's Chieftain RV）与 Viewpoint - 3D RV Van 的车辆名称、部件、沙盒、物品、菜单、窗口和提示。
+支持 Viewpoint 0.1.7 正式版、0.1.7-rc4 测试版与 0.1.6.2，以及 QOL 的 Controller Support 与 Legacy 0.1.6 子模组（Additional Features 的旧译文保留）。
+PZ_Optimization本体需按原作者步骤手动安装；本汉化只修改显示。
+需要游戏 42.21、ZombieBuddy 2.3.0 以上和目标模组。
+启用后重启游戏，并通过 ZombieBuddy 的正常流程批准汉化补丁 laoyu.javacn。
+可与老余自用汉化同时启用；本模组不要求安装普通版。
+另为提供版本中的23个导入光影包补充中文显示，光影包需单独导入。

@@ -1,0 +1,16 @@
+{
+  "ContextMenu_GateMotor_Root": "门机",
+  "ContextMenu_GateMotor_Install": "安装门机",
+  "ContextMenu_GateMotor_InstallRequires": "需要电工 %1 级和一个门机套装。",
+  "ContextMenu_GateMotor_MotorInfoRemoteId": "门机信息：遥控编号 %1",
+  "ContextMenu_GateMotor_PairRemote": "配对远程遥控器",
+  "ContextMenu_GateMotor_RemoteLabel": "%1（编号 %2）",
+  "ContextMenu_GateMotor_NoRemotes": "主物品栏中没有远程遥控器",
+  "ContextMenu_GateMotor_Trigger": "遥控开关门",
+  "ContextMenu_GateMotor_TriggerRequiresRemote": "主物品栏中需持有已配对的远程遥控器。",
+  "ContextMenu_GateMotor_Remove": "拆除门机",
+  "ContextMenu_GateMotor_ElectricalRequires": "需要电工 %1 级。",
+  "ContextMenu_AGMAddon_SetShortcutRemote": "设为快捷遥控器（编号 %1）",
+  "ContextMenu_AGMAddon_CurrentShortcutRemote": "当前快捷遥控器（编号 %1）",
+  "ContextMenu_AGMAddon_ClearShortcutRemote": "清除快捷遥控器"
+}

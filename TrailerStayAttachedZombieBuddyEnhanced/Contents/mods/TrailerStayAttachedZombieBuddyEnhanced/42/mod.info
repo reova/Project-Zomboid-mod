@@ -1,0 +1,13 @@
+id=TrailerStayAttachedZombieBuddyEnhanced
+name=Trailer Stay Attached - ZombieBuddy Enhanced
+author=老余
+description=ZombieBuddy-enhanced Build 42.20 trailer physics fix. Prevents collision-impulse detachment, limits unsafe jackknife angles before the trailer overlaps the towing vehicle, and ignores only brief collision-induced tilt while preserving manual detach and genuine rollover detach.
+modversion=1.1.1
+versionMin=42.20
+require=\ZombieBuddy
+javaJarFile=media/java/client/TrailerStayAttachedZombieBuddyEnhanced.jar
+javaPkgName=com.yuruichang.trailerstayattachedzb
+ZBVersionMin=2.3.2
+ZBVersionMax=2.999.999
+javaJarFile2=media/java/client/TrailerStayAttachedZombieBuddyEnhanced-beta.jar
+ZBVersionMin2=3.0.0-beta1

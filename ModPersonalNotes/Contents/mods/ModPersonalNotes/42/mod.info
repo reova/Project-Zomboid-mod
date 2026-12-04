@@ -1,0 +1,9 @@
+name=模组详细备注 - Mod Personal Notes
+id=ModPersonalNotes
+author=老余
+poster=poster.png
+icon=icon.png
+description=在模组管理器的信息区编辑多行个人备注，切换模组说明与个人备注，并搜索备注关键词。界面跟随游戏语言切换中英文。Edit multiline personal notes in the mod manager, switch between mod info and notes, and search saved notes. Chinese and English UI follows the game language. Compatible with ModTag and ModFolders.
+modversion=1.0.3
+versionMin=42.20
+category=features

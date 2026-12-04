@@ -1,0 +1,5 @@
+id=CustomSandboxSettingsShare
+name=自定义沙盒设置一键分享 / One-Click Custom Sandbox Settings Share
+description=Exports every currently available custom sandbox option to a copyable string and safely imports shared strings. Options added by Mods that are not installed locally are skipped instead of causing errors.
+modversion=1.0.2
+versionMin=42.20

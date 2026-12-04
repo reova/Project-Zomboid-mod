@@ -1,0 +1,9 @@
+{
+  "IGUI_VehicleNameVCD_Carrier": "Flatbed Recovery Truck",
+  "IGUI_VehiclePartVCDRamp": "Hydraulic flatbed assembly",
+  "IGUI_VehiclePartVCDWinchRig": "Recovery winch",
+  "IGUI_VCDPartTruckBedOpen": "Side toolbox",
+  "IGUI_VCDPartEngineDoor": "Cab service cover",
+  "IGUI_VehiclePartVCDSideToolbox": "Side toolbox",
+  "IGUI_ContainerTitle_VCDSideToolbox": "Side toolbox"
+}

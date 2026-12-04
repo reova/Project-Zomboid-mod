@@ -1,0 +1,5 @@
+id=HighSpeedActionFix
+name=High-Speed Action Fix / 高速动作不中断修复
+description=Prevents queued reading, crafting, chopping and other timed actions from being cancelled when switching directly to the higher fast-forward speeds. Inserts one safe x2 transition frame and preserves pause, manual cancellation and automatic danger slowdown.
+modversion=1.0.0
+versionMin=42.20

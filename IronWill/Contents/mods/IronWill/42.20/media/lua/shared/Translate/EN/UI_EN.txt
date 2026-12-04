@@ -1,0 +1,4 @@
+UI_EN = {
+    UI_trait_IronWill = "Iron Will",
+    UI_trait_IronWillDesc = "No matter the horror or despair you face, you remain composed and never suffer stress.",
+}

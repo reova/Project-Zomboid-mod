@@ -1,0 +1,13 @@
+module IronWill
+{
+    character_trait_definition IronWill:ironwill
+    {
+        IsProfessionTrait = false,
+        DisabledInMultiplayer = false,
+        CharacterTrait = IronWill:ironwill,
+        Cost = 6,
+        UIName = UI_trait_IronWill,
+        UIDescription = UI_trait_IronWillDesc,
+        MutuallyExclusiveTraits = base:cowardly;base:agoraphobic;base:claustrophobic;base:hemophobic;base:adrenalinejunkie;base:brave;base:desensitized,
+    }
+}

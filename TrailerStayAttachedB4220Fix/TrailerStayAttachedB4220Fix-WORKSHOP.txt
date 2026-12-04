@@ -1,0 +1,97 @@
+[h1]拖挂车防脱离+防飞起 / Trailer Stay Attached[/h1]
+
+[b]修复 Build 42.20 中碰撞脱离与行驶中拖车被甩飞的两个问题。[/b]
+
+在 Build 42.20 中，驾驶车辆牵引拖挂车行驶时，一旦与僵尸、栅栏/树木等障碍物或建筑发生碰撞，拖挂车就会自动从牵引车上脱离，并伴随金属断裂声。
+
+同时，行驶过程中拖挂车还经常被物理引擎抛起、甩离牵引车，在空中乱飞导致整车失控。
+
+本 Mod 在行驶与碰撞期间持续保持拖挂连接，碰撞冲击不再触发拖挂脱离；一旦检测到拖车被甩离挂车钩，会立即把它吸回原位并重建约束，恢复稳定跟随。
+
+[h2]功能[/h2]
+[list]
+[*]碰撞僵尸、障碍物或建筑时，拖挂车不再自动脱离。
+[*]行驶中拖挂始终保持连接，碰撞后无需重新挂车。
+[*]拖车被物理引擎甩飞/抛起时自动吸回挂车钩位置，不再乱飞失控。
+[*]极端碰撞下即使触发原版脱钩判定，行驶中也会自动重新挂接。
+[*]倒车拐弯时自动减轻转向阻止折叠加深，拖车甩飞会被软吸回，脱钩会在摆正后自动重挂。
+[*]手动解挂不受影响：仍可从车辆径向菜单正常解挂拖车。
+[*]拖车翻覆/严重倾斜时自动脱离的原版安全机制保持不变。
+[*]不修改车辆脚本、车辆属性或任何游戏文件，不影响存档。
+[*]支持单人游戏及多人游戏。
+[/list]
+
+[h2]安装与使用[/h2]
+[list]
+[*]将 TrailerStayAttachedB4220Fix 文件夹放入 Zomboid/mods 目录，并在游戏模组菜单中启用。
+[*]启用后无需任何操作，自动生效；可加入现有存档。
+[*]多人游戏：联机时每位玩家（至少是驾驶车辆的那位）都应启用本 Mod；服务器无需额外配置。
+[/list]
+
+[h2]兼容性[/h2]
+[list]
+[*]Project Zomboid Build 42.20+
+[*]单人游戏 / 多人游戏
+[*]可添加到现有存档
+[*]无前置模组
+[*]不添加物品、配方或沙盒设置
+[/list]
+
+[h2]已知限制[/h2]
+[list]
+[*]倒车拐弯时若拖车折叠到与主车车身重叠，仍可能出现原版物理引擎的碰撞抖动。游戏未开放“禁用两车碰撞”的接口，本 Mod 只能减轻转向阻止折角加深，无法完全消除该原版物理表现；慢速倒车拐弯时最明显。
+[/list]
+
+[h2]模组信息[/h2]
+[b]Mod ID:[/b] TrailerStayAttachedB4220Fix
+[b]Version:[/b] 1.3.2
+
+[hr][/hr]
+
+[h1]Trailer Stay Attached[/h1]
+
+[b]Fix trailers detaching on impact AND flying around while driving on Build 42.20.[/b]
+
+On Build 42.20, when a vehicle towing a trailer collides with a zombie, an obstacle such as a fence or tree, or a building, the trailer automatically detaches from the towing vehicle with a metal break sound.
+
+Driving with a trailer is also prone to a known physics issue: the trailer gets launched into the air / thrown around, making the whole rig uncontrollable.
+
+This mod keeps the hitch connection firm while driving and during collisions, so impacts no longer knock the trailer off. It also watches the trailer's position and, the moment the trailer is thrown away from the hitch, snaps it straight back onto the hitch point and rebuilds the constraint, so it follows smoothly instead of flying around.
+
+[h2]Features[/h2]
+[list]
+[*]Trailers no longer detach when colliding with zombies, obstacles, or buildings.
+[*]The trailer stays connected while driving; no need to re-hitch after a collision.
+[*]A trailer thrown into the air / flung off the hitch is automatically pulled back into place, so it no longer flies around and causes loss of control.
+[*]Even if a hard collision still trips the vanilla detach check, the trailer is automatically re-hitched while you keep driving.
+[*]While backing up with a trailer, steering is eased to stop the fold from deepening; a flung trailer is gently pulled back, and if it detaches during a jackknife it is re-hitched once the rig is straightened out.
+[*]Manual detach still works: unhitch the trailer anytime from the vehicle radial menu.
+[*]The vanilla safeguard that detaches a tipped-over / severely tilted trailer is unchanged.
+[*]No vehicle scripts, vehicle stats, or game files are modified; saves are unaffected.
+[*]Designed for both single-player and multiplayer.
+[/list]
+
+[h2]Install & Use[/h2]
+[list]
+[*]Place the TrailerStayAttachedB4220Fix folder into Zomboid/mods and enable it in the game's mod menu.
+[*]No further action needed; it works automatically and can be added to existing saves.
+[*]Multiplayer: every player (at least the driver) should enable this mod; no server-side configuration is required.
+[/list]
+
+[h2]Compatibility[/h2]
+[list]
+[*]Project Zomboid Build 42.20+
+[*]Single-player / Multiplayer
+[*]Can be added to an existing save
+[*]No required mods
+[*]Adds no items, recipes, or sandbox settings
+[/list]
+
+[h2]Known Limitations[/h2]
+[list]
+[*]While reversing and turning, if the trailer folds until its body overlaps the towing vehicle, the vanilla physics can still produce collision jitter. The game offers no way to disable collision between the two hitched vehicles, so this mod can only ease the steering to stop the fold from deepening; it cannot fully remove that vanilla behavior. It is most noticeable when reversing very slowly and turning.
+[/list]
+
+[h2]Mod Information[/h2]
+[b]Mod ID:[/b] TrailerStayAttachedB4220Fix
+[b]Version:[/b] 1.3.2

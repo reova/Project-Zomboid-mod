@@ -1,0 +1,258 @@
+module Base
+{
+    model VCD_Carrier
+    {
+        mesh = VCD_Carrier,
+        texture = Vehicles/VCD_SourceAtlasHD,
+        shader = VCD_Body,
+        static = true,
+    }
+    model VCD_Flatbed
+    {
+        mesh = VCD_Flatbed,
+        texture = Vehicles/VCD_SourceAtlasHD,
+        shader = VCD_Deck,
+        static = true,
+    }
+    model VCD_Wheel
+    {
+        mesh = VCD_Wheel,
+        texture = Vehicles/VCD_SourceAtlasHD,
+        shader = VCD_WheelMaterial,
+        static = true,
+    }
+    model VCD_Hydraulic { mesh = VCD_Hydraulic, texture = Vehicles/VCD_SourceAtlasHD, shader = VCD_Part, static = true, }
+    model VCD_HydraulicRod { mesh = VCD_HydraulicRod, texture = Vehicles/VCD_SourceAtlasHD, shader = VCD_Part, static = true, }
+    model VCD_DoorL { mesh = VCD_DoorL, texture = Vehicles/VCD_SourceAtlasHD, shader = VCD_Paint, static = true, }
+    model VCD_DoorR { mesh = VCD_DoorR, texture = Vehicles/VCD_SourceAtlasHD, shader = VCD_Paint, static = true, }
+    model VCD_WindowL { mesh = VCD_WindowL, texture = Vehicles/VCD_SourceGlass, shader = VCD_Glass, static = true, }
+    model VCD_WindowR { mesh = VCD_WindowR, texture = Vehicles/VCD_SourceGlass, shader = VCD_Glass, static = true, }
+    model VCD_Windshield { mesh = VCD_Windshield, texture = Vehicles/VCD_SourceGlass, shader = VCD_Glass, static = true, }
+    model VCD_WheelR { mesh = VCD_WheelR, texture = Vehicles/VCD_SourceAtlasHD, shader = VCD_WheelMaterial, static = true, }
+    model VCD_RearWheel { mesh = VCD_RearWheel, texture = Vehicles/VCD_SourceAtlasHD, shader = VCD_WheelMaterial, static = true, }
+    model VCD_RearWheelR { mesh = VCD_RearWheelR, texture = Vehicles/VCD_SourceAtlasHD, shader = VCD_WheelMaterial, static = true, }
+    model VCD_Cable { mesh = VCD_Cable, texture = Vehicles/VCD_Cable, shader = VCD_Part, static = true, }
+    model VCD_WinchDrum { mesh = VCD_WinchDrum, texture = Vehicles/VCD_SourceAtlasHD, shader = VCD_Part, static = true, }
+    model VCD_WinchStowed { mesh = VCD_WinchStowed, texture = Vehicles/VCD_SourceAtlasHD, shader = VCD_Part, static = true, }
+    model VCD_WinchHook { mesh = VCD_WinchHook, texture = Vehicles/VCD_SourceAtlasHD, shader = VCD_Part, static = true, }
+    model VCD_CabinShade { mesh = VCD_CabinShade, texture = Vehicles/VCD_CabinShade, shader = VCD_Part, static = true, }
+    item VCDSeat { ItemType = base:normal, DisplayCategory = VehicleMaintenance, DisplayName = VCDSeat, Icon = CarSeat, Weight = 18, VehicleType = 2, ConditionMax = 100, MechanicsItem = true, MaxCapacity = 20, }
+    item VCDToolbox { ItemType = base:normal, DisplayCategory = VehicleMaintenance, DisplayName = VCDToolbox, Icon = Toolbox, Weight = 30, VehicleType = 2, ConditionMax = 100, MechanicsItem = true, MaxCapacity = 120, }
+    item VCDDeckAssembly { ItemType = base:normal, DisplayCategory = VehicleMaintenance, DisplayName = VCDDeckAssembly, Icon = VCDDeck, Weight = 80, VehicleType = 2, ConditionMax = 100, MechanicsItem = true, MaxCapacity = 0, }
+    item VCDWinchAssembly { ItemType = base:normal, DisplayCategory = VehicleMaintenance, DisplayName = VCDWinchAssembly, Icon = VCDWinch, Weight = 35, VehicleType = 2, ConditionMax = 100, MechanicsItem = true, MaxCapacity = 0, }
+    vehicle VCD_Carrier
+    {
+        template! = PickUpTruck,
+        mechanicType = 2,
+        engineRepairLevel = 4,
+        carMechanicsOverlay = Base.VCD_Carrier,
+        template = PassengerSeat2,
+        model { file = VCD_Carrier, scale = 1.0, offset = 0.0 0.0 0.0, }
+        skin { texture = Vehicles/VCD_SourceAtlasHD, }
+        textureMask = Vehicles/VCD_NeutralMask,
+        textureLights = Vehicles/VCD_Blank,
+        textureDamage1Overlay = Vehicles/VCD_Blank,
+        textureDamage2Overlay = Vehicles/VCD_Blank,
+        textureDamage1Shell = Vehicles/VCD_Blank,
+        textureDamage2Shell = Vehicles/VCD_Blank,
+        textureRust = Vehicles/VCD_Blank,
+        extents = 2.46 1.2 9.18,
+        physicsChassisShape = 2.46 0.35 9.18,
+        useChassisPhysicsCollision = true,
+        centerOfMassOffset = 0.0 0.25 -0.725,
+        mass = 1400,
+        engineForce = 4450,
+        brakingForce = 40,
+        stoppingMovementForce = 4.0,
+        maxSpeed = 60,
+        maxSpeedReverse = 18,
+        offRoadEfficiency = 1.2,
+        wheelFriction = 1.7,
+        suspensionStiffness = 80,
+        suspensionCompression = 8.5,
+        suspensionDamping = 9.5,
+        maxSuspensionTravelCm = 12,
+        rollInfluence = 0.08,
+        steeringIncrement = 0.04,
+        steeringClamp = 0.25,
+        suspensionRestLength = 0.3,
+        shadowExtents = 2.35 8.0,
+        shadowOffset = 0.0 0.0,
+        wheel FrontLeft { front = true, offset = 1.01336 -0.246975 2.416417, radius = 0.455615, width = 0.348056, }
+        wheel FrontRight { front = true, offset = -1.01336 -0.246975 2.416417, radius = 0.455615, width = 0.348056, }
+        wheel RearLeft { front = false, offset = 0.862572 -0.246028 -2.345029, radius = 0.443216, width = 0.534488, }
+        wheel RearRight { front = false, offset = -0.862572 -0.246028 -2.345029, radius = 0.443216, width = 0.534488, }
+        passenger FrontLeft
+        {
+            showPassenger = false,
+            position inside { offset = 0.57 0.7 2.95, rotate = 0.0 0.0 0.0, }
+            position outside { offset = 1.8 -0.6 3.05, rotate = 0.0 0.0 0.0, area = SeatFrontLeft, }
+        }
+        passenger FrontRight
+        {
+            showPassenger = false,
+            position inside { offset = -0.57 0.7 2.95, rotate = 0.0 0.0 0.0, }
+            position outside { offset = -1.8 -0.6 3.05, rotate = 0.0 0.0 0.0, area = SeatFrontRight, }
+        }
+        area SeatFrontLeft { xywh = 1.6 3.05 0.8 1.0, }
+        area SeatFrontRight { xywh = -1.6 3.05 0.8 1.0, }
+        area Engine { xywh = 0.0 4.5 2.0 1.0, }
+        area GasTank { xywh = 1.72 -0.59 0.85 1.1, }
+        part GasTank { area = GasTank, mechanicArea = GasTank, }
+        attachment trailer { offset = 0.0 0.05 -5.25, rotate = 0.0 0.0 0.0, }
+        attachment trailerfront { offset = 0.0 0.05 3.98, rotate = 0.0 0.0 0.0, }
+        attachment VCDWinchNative { offset = 0.0 0.0 -9.0, rotate = 0.0 0.0 0.0, }
+        attachment VCDWinch { offset = 0.0 0.8 0.5, rotate = 0.0 0.0 0.0, }
+        part VCDWinchRig { category = nodisplay,
+            model drum { file = VCD_WinchDrum, offset = 0.011913745 0.670267268 0.603550298, rotate = 0 0 0, }
+            model stowed { file = VCD_WinchStowed, offset = 0 .483501046 .798459159, rotate = 0 0 0, }
+            model hook { file = VCD_WinchHook, offset = 0 0 0, rotate = 0 0 0, }
+        }
+        part VCDWinchCable { category = nodisplay,
+            model cable1 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable2 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable3 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable4 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable5 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable6 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable7 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable8 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable9 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable10 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable11 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable12 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable13 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable14 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable15 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable16 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable17 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable18 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable19 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable20 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable21 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable22 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable23 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable24 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable25 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable26 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable27 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable28 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable29 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable30 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable31 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable32 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable33 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable34 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable35 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable36 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable37 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable38 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable39 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable40 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable41 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable42 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable43 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable44 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable45 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable46 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable47 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable48 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable49 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable50 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable51 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable52 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable53 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable54 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable55 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable56 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable57 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable58 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable59 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable60 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable61 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable62 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable63 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable64 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable65 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable66 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable67 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable68 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable69 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable70 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable71 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable72 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable73 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable74 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable75 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable76 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable77 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable78 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable79 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable80 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable81 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable82 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable83 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable84 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable85 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable86 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable87 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable88 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable89 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable90 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable91 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable92 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable93 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable94 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable95 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+            model cable96 { file = VCD_Cable, offset = 0.0 0.0 0.0, }
+        }
+        part VCDCabinShade { category = nodisplay, model shade { file = VCD_CabinShade, offset = 0 0 0, } }
+        part VCDRamp
+        {
+            category = nodisplay,
+            model bed { file = VCD_Flatbed, offset = 0.0 0.4835010 0.7984592, rotate = 0.0 0.0 0.0, }
+        }
+        part DoorFrontLeft { model vcdDoor { file = VCD_DoorL, offset = 0.974544 0.000000 3.576506, } }
+        part DoorFrontRight { model vcdDoor { file = VCD_DoorR, offset = -0.974544 0.000000 3.576506, } }
+        part WindowFrontLeft { model vcdWindow { file = VCD_WindowL, offset = 0.974544 0.000000 3.576506, } }
+        part WindowFrontRight { model vcdWindow { file = VCD_WindowR, offset = -0.974544 0.000000 3.576506, } }
+        part Windshield { model vcdGlass { file = VCD_Windshield, offset = 0.0 0.0 0.0, } }
+        part TireFrontLeft { model InflatedTirePlusWheel { file = VCD_Wheel, } }
+        part TireFrontRight { model InflatedTirePlusWheel { file = VCD_WheelR, } }
+        part TireRearLeft { model InflatedTirePlusWheel { file = VCD_RearWheel, } }
+        part TireRearRight { model InflatedTirePlusWheel { file = VCD_RearWheelR, } }
+
+        part GasTank { container { capacity = 90, conditionAffectsCapacity = false, } }
+        part SeatFrontLeft { specificItem = false, itemType = Base.VCDSeat, container { capacity = 20, seat = FrontLeft, } }
+        part SeatFrontRight { specificItem = false, itemType = Base.VCDSeat, container { capacity = 20, seat = FrontRight, } }
+        part TruckBedOpen { specificItem = false, itemType = Base.VCDToolbox, container { capacity = 120, } }
+        part WindshieldRear { category = nodisplay, }
+        part VCDRamp { category = bodywork, specificItem = false, itemType = Base.VCDDeckAssembly, durability = 10, repairMechanic = true, lua { create = Vehicles.Create.Default, } }
+        part VCDWinchRig { category = bodywork, specificItem = false, itemType = Base.VCDWinchAssembly, durability = 8, repairMechanic = true, lua { create = Vehicles.Create.Default, } }
+        part Battery { specificItem = false, itemType = Base.CarBattery2, durability = 5, }
+        part GasTank { specificItem = false, itemType = Base.NormalGasTank2, durability = 5, }
+        part Muffler { specificItem = false, itemType = Base.NormalCarMuffler2, durability = 5, }
+        part EngineDoor { specificItem = false, itemType = Base.EngineDoor2, durability = 5, }
+        part Windshield { specificItem = false, itemType = Base.Windshield2, durability = 5, }
+        part DoorFrontLeft { specificItem = false, itemType = Base.FrontCarDoor2, durability = 5, }
+        part DoorFrontRight { specificItem = false, itemType = Base.FrontCarDoor2, durability = 5, }
+        part WindowFrontLeft { specificItem = false, itemType = Base.FrontWindow2, durability = 5, }
+        part WindowFrontRight { specificItem = false, itemType = Base.FrontWindow2, durability = 5, }
+        part TireFrontLeft { specificItem = false, itemType = Base.NormalTire2, durability = 5, }
+        part BrakeFrontLeft { specificItem = false, itemType = Base.NormalBrake2, durability = 5, }
+        part SuspensionFrontLeft { specificItem = false, itemType = Base.NormalSuspension2, durability = 5, }
+        part TireFrontRight { specificItem = false, itemType = Base.NormalTire2, durability = 5, }
+        part BrakeFrontRight { specificItem = false, itemType = Base.NormalBrake2, durability = 5, }
+        part SuspensionFrontRight { specificItem = false, itemType = Base.NormalSuspension2, durability = 5, }
+        part TireRearLeft { specificItem = false, itemType = Base.NormalTire2, durability = 5, }
+        part BrakeRearLeft { specificItem = false, itemType = Base.NormalBrake2, durability = 5, }
+        part SuspensionRearLeft { specificItem = false, itemType = Base.NormalSuspension2, durability = 5, }
+        part TireRearRight { specificItem = false, itemType = Base.NormalTire2, durability = 5, }
+        part BrakeRearRight { specificItem = false, itemType = Base.NormalBrake2, durability = 5, }
+        part SuspensionRearRight { specificItem = false, itemType = Base.NormalSuspension2, durability = 5, }
+        part GloveBox { container { capacity = 8, } }
+        area VCDToolbox { xywh = 0.0 -0.35 4.0 3.0, }
+        part TruckBedOpen { area = VCDToolbox, mechanicArea = VCDToolbox, container { test = Vehicles.ContainerAccess.TruckBedOpen, } }
+    }
+}
+

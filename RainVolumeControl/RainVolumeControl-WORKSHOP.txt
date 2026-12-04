@@ -1,0 +1,2 @@
+始终小雨声 / Always Light Rain 2.0.0
+所有有雨状态统一使用原版极轻雨音频参数 0.01，无雨恢复 0。无需设置。需要 ZombieBuddy Java Agent。实际听感待游戏内验证。

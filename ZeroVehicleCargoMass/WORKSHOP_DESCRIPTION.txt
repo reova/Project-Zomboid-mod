@@ -1,0 +1,41 @@
+[h1]车辆货物零载重 / Zero Vehicle Cargo Mass[/h1]
+
+车辆后备箱明明还有容量，却因为货物总重过高而下沉、卡地或无法开动？本模组只取消车辆容器货物对车辆物理质量的贡献，不改变容器容量规则。
+
+[b]示例[/b]
+[list]
+[*]后备箱容量 300，装入重量 200 后仍显示并限制为 200 / 300；
+[*]这批货物对车辆物理质量的贡献为 0；
+[*]车辆基础质量和发动机、轮胎、车门等已安装零部件重量保持原样。
+[/list]
+
+[b]作用范围[/b]
+[list]
+[*]所有原版与模组车辆；
+[*]所有 VehiclePart 容器，包括后备箱、座位、手套箱、拖车和模组新增货箱；
+[*]单人、客户端和专用服务器共享同一实现。
+[/list]
+
+[b]前置要求[/b]
+[list]
+[*]Project Zomboid Build 42.20+
+[*]ZombieBuddy 稳定版 2.3.2+（2.x）或 BETA 3.0.0-beta1（二选一，自动选择对应补丁）
+[*]必须实际安装 ZombieBuddy Java Agent；仅订阅前置 Workshop 项目不足以加载 Java 补丁
+[/list]
+
+多人游戏中，服务器和所有客户端都应安装并启用本模组与 ZombieBuddy。若另一个 Java 模组也替换 BaseVehicle.updateTotalMass()，请勿同时使用。
+
+[b]重量诊断[/b]
+有货车辆首次计算、任一相关重量变化或卸空时，console.txt 会输出一行 [ZeroVehicleCargoMass][Weight] 记录，包含被排除的货物重量、最终物理重量和原版对照重量；相同状态不会重复刷屏。
+
+[hr][/hr]
+
+[h1]English[/h1]
+
+Cargo inside every vehicle container keeps its normal capacity usage and UI weight, but contributes zero to the vehicle's physical mass. A 300-capacity trunk carrying 200 weight still reads and enforces 200 / 300; that cargo adds 0 vehicle mass. Base vehicle mass and installed-part weight remain unchanged.
+
+Applies to every VehiclePart container on vanilla and modded vehicles, including trunks, seats, glove boxes, trailers, and custom cargo compartments.
+
+Change-only [ZeroVehicleCargoMass][Weight] entries in console.txt report excluded cargo weight, final physical mass, and the comparable vanilla mass.
+
+Version 1.1.1 supports Project Zomboid 42.20+ with ZombieBuddy stable 2.3.2+ (2.x) or BETA 3.0.0-beta1. Install either framework with its corresponding Java Agent. The loader automatically selects the matching JAR. This release is unsigned; allow unsigned mods in ZombieBuddy and approve loading when prompted. In multiplayer, use matching mod and framework versions on the server and clients.

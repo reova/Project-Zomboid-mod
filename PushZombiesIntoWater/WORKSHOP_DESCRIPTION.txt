@@ -1,0 +1,82 @@
+[h1]推僵尸入水 / Push Zombies Into Water[/h1]
+
+[b]让水边战斗真正利用环境。[/b]
+
+当你站在僵尸与水面的相反方向，将靠近岸边的僵尸推向水面时，僵尸会跌入水中、逐渐下沉并淹死。
+
+[h2]功能[/h2]
+[list]
+[*]僵尸被推入水中后播放约 1.8 秒的下沉与淡出动画。
+[*]动画结束后僵尸才会死亡，不再碰到水面就立即死亡。
+[*]淹死后的尸体不会显示在水面上。
+[*]尸体仍保留为地面容器，可从岸边地面物品栏中查看和搜刮。
+[*]尸体原有的衣物及物品均会正常保留。
+[*]只有实际朝相邻水面推搡岸边僵尸时才会触发。
+[*]普通武器攻击、踩踏、玩家、动物、物品及其他游戏规则不受影响。
+[*]支持单人游戏及多人游戏。
+[/list]
+
+[h2]使用方法[/h2]
+[olist]
+[*]让僵尸靠近河流、湖泊或其他水面边缘。
+[*]站在僵尸与水面的相反方向。
+[*]朝水面方向推搡僵尸。
+[/olist]
+
+如果僵尸身后不是相邻水格，或推动方向没有朝向水面，则不会触发淹死效果。
+
+[h2]兼容性[/h2]
+[list]
+[*]Project Zomboid Build 42.20+
+[*]单人游戏 / 多人游戏
+[*]可添加到现有存档
+[*]无前置模组
+[*]不添加物品、配方或沙盒设置
+[/list]
+
+[h2]模组信息[/h2]
+[b]Mod ID:[/b] PushZombiesIntoWater
+[b]Version:[/b] 1.1.0
+
+[hr][/hr]
+
+[h1]Push Zombies Into Water[/h1]
+
+[b]Turn the shoreline into part of the fight.[/b]
+
+When a zombie is close to the shore, stand on the opposite side and shove it toward the water. The zombie will fall into the water, slowly sink, and drown.
+
+[h2]Features[/h2]
+[list]
+[*]A roughly 1.8-second sinking and fading animation plays after a zombie is pushed into water.
+[*]The zombie dies after the animation instead of dying immediately on contact with the water.
+[*]Drowned corpses are not rendered on the water surface.
+[*]The corpse remains available as a ground container and can be looted from the shore.
+[*]All clothing and items carried by the zombie are preserved normally.
+[*]The effect only triggers when a shoreline zombie is actually shoved toward an adjacent water tile.
+[*]Normal weapon attacks, stomps, players, animals, items, and other game rules are unchanged.
+[*]Designed for both single-player and multiplayer.
+[/list]
+
+[h2]How to Use[/h2]
+[olist]
+[*]Bring a zombie close to the edge of a river, lake, or other body of water.
+[*]Stand between the zombie and the land, opposite the water.
+[*]Shove the zombie toward the water.
+[/olist]
+
+The drowning effect will not trigger if there is no adjacent water tile behind the zombie or if the shove is not directed toward the water.
+
+[h2]Compatibility[/h2]
+[list]
+[*]Project Zomboid Build 42.20+
+[*]Single-player / Multiplayer
+[*]Can be added to an existing save
+[*]No required mods
+[*]Adds no items, recipes, or sandbox settings
+[/list]
+
+[h2]Mod Information[/h2]
+[b]Mod ID:[/b] PushZombiesIntoWater
+[b]Version:[/b] 1.1.0
+

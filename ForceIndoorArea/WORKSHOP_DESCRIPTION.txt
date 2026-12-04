@@ -1,0 +1,73 @@
+[h1]强制室内区域 / Force Indoor Area[/h1]
+手动拖选一个矩形，把其中原本没有房间的格子设为真正的室内房间。无需封闭墙体、门窗或屋顶，适合开放式基地、未封闭建筑和手动修正室内判定。
+
+[h2]功能[/h2]
+[list]
+[*]右键地面进入框选，按住左键拖出矩形，松开应用；右键或 Esc 取消。
+[*]仅影响当前楼层，上下楼层可以分别框选。
+[*]记录随存档保存，重进后恢复；支持删除此处区域和撤销最近一次框选。
+[*]右键“显示 / 管理手动室内区域”，查看当前层周围 80 格内的手动区域，不显示系统房间。
+[*]管理窗口支持删除整区和逐格擦除；擦除后的不规则范围随存档保存，空格可重新框选。
+[*]界面语言自动跟随游戏设置，支持中文与英文。
+[*]创建后的整理失败会回滚；管理窗口可恢复仍存在的本模组遗漏房间记录，不接管系统房间。
+[*]保留原有地图房间，只给没有房间的格子补充室内房间。
+[*]注册原版房间并更新室内属性，初始僵尸生成关闭。
+[*]按相邻真实建筑登记：有预设邻居→预设，只有玩家自建邻居→玩家自建，没有邻居→预设；包含上下层，预设优先。
+[*]相邻手动房间加入对应的实际建筑，共享建筑归属；删除区域只移除手动房间，保留实际房屋和原房间状态。
+[*]玩家自建类型的手动区域不会被自动重建删除；载入过程中新识别的自建房间参与登记类型判断。
+[/list]
+
+[h2]前置与安装[/h2]
+需要 ZombieBuddy，并已安装与其版本对应的 Java 运行时。启用本模组和 ZombieBuddy 后，完全退出并重新启动游戏，再为存档启用本模组。
+适用于 Build 42.20.4+，当前版本仅支持单人游戏。联机菜单会禁用。
+
+[h2]使用[/h2]
+右键地面 → 强制室内区域 → 框选室内区域。
+右键区域内地面可删除该区域，也可以使用“撤销最近一次框选”。打开管理窗口后，选择“删除整区”或“逐格擦除”，再左键点击高亮格。右键 / Esc 停止删除；隐藏区域或关闭窗口也会停止编辑。
+
+[h2]限制[/h2]
+[list]
+[*]单次最多 4096 格、单边最多 128 格；每个存档最多 64 个区域、总计 65536 格。
+[*]框选时格子必须已加载，不允许与仍保留的手动标记格重叠；已擦除的空格可重新添加。
+[*]跨地图元单元边界时会拆成多个原版房间。
+[*]不创建墙体、门窗、屋顶或碰撞，也不阻挡僵尸进入。温度和水电仍按游戏对房间的规则处理。
+[*]依赖实际墙体、屋顶或独立区域拓扑的其他功能及模组，仍可能有自己的条件。
+[*]停用本模组并完全重启后，强制区域不再注册，原地图建筑保留。
+[/list]
+
+[h2]验证状态[/h2]
+已通过编译、300 组随机布局、原版接口和 Lua 保存/重载/删除/框选逻辑测试。实际鼠标操作、雨天与温度表现、房屋边缘和其他模组兼容性尚待游戏内验证。
+
+[h1]English[/h1]
+Drag a rectangle to turn tiles without an existing room into real indoor rooms. No enclosed walls, windows or roof are required. Useful for open bases, unfinished buildings and manually correcting indoor detection.
+
+[h2]Features[/h2]
+[list]
+[*]Right-click the ground, choose Force Indoor Area, then select an area. Hold the left mouse button to drag; release to apply. Right-click or Esc cancels.
+[*]Affects the current floor only. Select each floor separately.
+[*]Areas are saved with the world and restored when loading. Remove an area at the clicked location or undo the last selection.
+[*]Open Show / manage manual indoor areas to highlight manual areas within 80 tiles on the current floor, excluding automatic rooms.
+[*]Delete a whole area or erase one tile per click. Irregular shapes persist; erased gaps can be selected again.
+[*]Chinese and English UI automatically follows the game language. Right-click / Esc stops editing; hiding or closing the manager also stops editing.
+[*]Post-creation errors roll back. The manager recovers surviving untracked rooms owned exclusively by this mod, excluding automatic rooms.
+[*]Existing map rooms are preserved. Only tiles without a room receive a new one.
+[*]Uses native game rooms and indoor properties. Initial zombie spawning in new rooms is disabled.
+[*]Registration follows neighboring physical buildings: predefined takes priority, only player-built neighbors give player-built registration, and isolated areas use predefined registration. Includes upper/lower floor footprints.
+[*]Adjacent manual rooms join the actual building. Removing an area deletes only its manual rooms, preserving physical rooms and their existing state.
+[*]Manual player-built areas survive automatic rebuilding; newly detected player-built rooms participate in registration during loading.
+[/list]
+
+[h2]Requirements[/h2]
+Requires ZombieBuddy with its matching Java runtime installed. Enable both mods, completely restart the game, and enable this mod for your save.
+Build 42.20.4+. Single player only; multiplayer editing is disabled.
+
+[h2]Limits[/h2]
+Up to 4096 tiles per selection and 128 per side. Up to 64 areas and 65536 selected tiles per save. All selected tiles must be loaded; selections cannot overlap. Remove an old area before changing its bounds. Areas crossing meta-cell boundaries become separate native rooms.
+
+Does not create physical walls, windows, roofs or collision, or block zombies. Temperature and utilities follow the game's room rules. Other systems and mods may still require actual roofs, walls or their own enclosure checks.
+Disabling the mod and completely restarting stops the areas from being registered; existing map buildings are preserved.
+
+Compilation, 300 randomized layouts, native API checks and Lua persistence/selection tests have passed. In-game mouse interaction, weather, temperature and compatibility testing remain pending.
+
+Version: 1.2.0
+Mod ID: ForceIndoorArea

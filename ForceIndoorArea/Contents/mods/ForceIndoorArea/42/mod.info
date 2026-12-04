@@ -1,0 +1,12 @@
+id=ForceIndoorArea
+name=Force Indoor Area / 强制室内区域
+author=老余
+poster=poster.png
+icon=icon.png
+description=右键框选真正的室内房间，无需墙窗或屋顶。自动中英文界面，可显示当前楼层附近的手动区域，支持整区删除、逐格擦除及存档恢复。保留系统房间。B42 单人模式，需要 ZombieBuddy Java 运行时，更新后完全重启。Create real indoor rooms without walls, windows or roofs. Chinese/English UI follows game language. View nearby manual areas on the current floor, remove whole areas or erase individual tiles. Saved with your world; automatic rooms preserved. B42 single player, requires ZombieBuddy Java runtime. Restart completely after updating.
+modversion=1.2.0
+versionMin=42.20.4
+require=\ZombieBuddy
+javaJarFile=media/java/shared/ForceIndoorArea.jar
+javaPkgName=local.forceindoor
+ZBVersionMin=2.3.2

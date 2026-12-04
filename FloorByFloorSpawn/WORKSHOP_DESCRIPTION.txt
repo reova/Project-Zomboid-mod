@@ -1,0 +1,89 @@
+[h1]逐层刷僵尸 / Floor by Floor Spawn[/h1]
+
+[b]以玩家所在层为中心，同时生成当前层、上两层和下两层（最多 5 层）。[/b]
+
+原版游戏中，僵尸只会在玩家第一次看到某个房间时生成，而且只生成在玩家所在楼层上下 1 层以内的房间。因此在有 3 楼及以上的建筑里，玩家在 1~2 楼时，3 楼以上的房间一直不会生成僵尸；这些僵尸因为“还不存在”，也不会被楼下的声音吸引下来。等玩家第一次爬上 3 楼，所有没生成的房间会一次性冒出大量新刷新的僵尸。
+
+本模组改为以玩家实际所在楼层为中心生成一个 5 层窗口：当前层、上两层和下两层。无论从底层向上探索，还是在“世界之巅”等地图从顶楼向下探索，前进方向的两层都会提前存在僵尸。楼层窗口只由玩家真实位置推进；隔层视野和模组主动排队的房间都不会继续扩张窗口，因此超高建筑不会连锁刷新整栋楼。
+
+[h2]功能[/h2]
+[list]
+[*]按玩家实际所在楼层推进：当前层、上两层、下两层（最多 5 层）同时生成。
+[*]上楼与下楼都能提前两层生成，兼容普通高楼和“世界之巅”顶楼出生玩法。
+[*]隔层视野和主动排队房间都不能推进窗口，超高建筑不会连锁刷完整栋楼。
+[*]第一次爬上 3 楼及以上时，不会一次性冒出大量新刷新的僵尸。
+[*]未到达的楼层保持原版空白状态，探索节奏更自然。
+[*]僵尸生成数量、装备与难度完全按沙盒人口设置计算，不会多刷。
+[*]不会重复生成：重进存档、重新加载区块都不会二次刷怪。
+[*]对体量特别大的建筑，远端区块加载后会自动补生成（仅限已经排到的那一层）。
+[*]不提前点亮未探索房间的小地图，不影响玩家出生点、尸潮或其他模组。
+[*]不修改任何游戏文件，不影响存档，可随时卸载。
+[/list]
+
+[h2]安装与使用[/h2]
+[list]
+[*]将 FloorByFloorSpawn 文件夹放入 Zomboid/mods 目录，并在游戏模组菜单中启用。
+[*]启用后无需任何操作，自动生效；可加入现有存档。
+[*]本模组为服务端逻辑：单人游戏直接生效；联机时服务器启用即可，客户端无需安装。
+[/list]
+
+[h2]兼容性[/h2]
+[list]
+[*]Project Zomboid Build 42.20+
+[*]单人游戏 / 多人游戏
+[*]可添加到现有存档
+[*]无前置模组
+[*]不添加物品、配方或沙盒设置
+[/list]
+
+[h2]模组信息[/h2]
+[b]Mod ID:[/b] FloorByFloorSpawn
+[b]Workshop ID:[/b] 3779607022
+[b]Version:[/b] 1.1.0
+[b]Game Version:[/b] Build 42.20+
+
+[hr][/hr]
+
+[h1]Floor by Floor Spawn[/h1]
+
+[b]A five-floor window follows each player: current, two above, and two below.[/b]
+
+In vanilla, zombies spawn only when a room is first seen, and only for rooms within one floor of the player. In buildings with a 3rd floor or higher, rooms two or more floors away never spawn while you stay on the lower floors — and since they do not exist yet, sound cannot attract them down. When you first climb upstairs, every unspawned room pops in at once.
+
+This mod maintains a five-floor spawn window centered on each player's actual floor: the current floor, two above, and two below. It works both when climbing upward from street level and when descending from a rooftop start such as World on Top. Only the player's physical location advances the window; distant rooms seen across an atrium and rooms queued by the mod cannot expand it, so very tall buildings never chain-spawn from end to end.
+
+[h2]Features[/h2]
+[list]
+[*]Progress follows the player's actual floor: current, two above, and two below (up to 5 floors).
+[*]Both ascent and descent pre-populate two floors ahead, including rooftop-start maps.
+[*]Distant sight and programmatically queued rooms cannot advance the window.
+[*]No freshly spawned zombie burst when you first reach floor 3 or above.
+[*]Unreached floors stay empty like vanilla, keeping the exploration pace natural.
+[*]Zombie counts, outfits, and difficulty still follow the sandbox population settings exactly.
+[*]Nothing is ever double-spawned: the vanilla doneSpawn and per-chunk spawned-room state are preserved across saves and chunk reloads.
+[*]Huge buildings are covered too: parts of already-queued floors whose chunks were not loaded yet are spawned automatically once they stream in.
+[*]Unseen rooms are not revealed on the map; player spawns, hordes, and other mods are unaffected.
+[*]No game files are modified and saves are untouched; the mod can be removed anytime.
+[/list]
+
+[h2]Install & Use[/h2]
+[list]
+[*]Place the FloorByFloorSpawn folder into Zomboid/mods and enable it in the game's mod menu.
+[*]No further action needed; it works automatically and can be added to existing saves.
+[*]Server-side mod: works in single player directly; on dedicated servers only the server needs it enabled.
+[/list]
+
+[h2]Compatibility[/h2]
+[list]
+[*]Project Zomboid Build 42.20+
+[*]Single-player / Multiplayer
+[*]Can be added to an existing save
+[*]No required mods
+[*]Adds no items, recipes, or sandbox settings
+[/list]
+
+[h2]Mod Information[/h2]
+[b]Mod ID:[/b] FloorByFloorSpawn
+[b]Workshop ID:[/b] 3779607022
+[b]Version:[/b] 1.1.0
+[b]Game Version:[/b] Build 42.20+

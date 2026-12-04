@@ -1,0 +1,10 @@
+id=RainVolumeControlB4220
+name=始终小雨声 / Always Light Rain - B42.20
+author=老余
+description=All positive rain audio intensity is fixed at 0.01 using vanilla sounds. Dry weather stays silent. Actual weather and precipitation are unchanged. Requires ZombieBuddy. Do not enable RainMute alongside this mod.
+modversion=2.0.0
+versionMin=42.20
+require=\ZombieBuddy
+javaJarFile=media/java/client/RainVolumeControl.jar
+javaPkgName=com.yuruichang.rainvolumecontrol
+ZBVersionMin=2.3.2

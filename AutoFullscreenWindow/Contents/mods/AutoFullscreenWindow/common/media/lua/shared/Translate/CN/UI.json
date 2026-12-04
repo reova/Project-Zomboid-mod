@@ -1,0 +1,4 @@
+{
+    "UI_AutoFullscreenWindow_Name": "自动全屏（窗口模式）",
+    "UI_AutoFullscreenWindow_Tooltip": "仅在普通窗口模式下可用。启用后，窗口会自动最大化到当前显示器的工作区，保留顶部标题栏且不覆盖任务栏。需要先运行模组目录中的“安装窗口助手.cmd”。"
+}

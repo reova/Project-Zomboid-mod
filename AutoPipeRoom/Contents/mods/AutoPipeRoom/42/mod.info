@@ -1,0 +1,6 @@
+id=AutoPipeRoom
+name=Auto Pipe Room
+author=老余
+description=在原始/模组房屋中自建房间时，让新放置的水槽、马桶、淋浴、浴缸、洗衣机自动接入房屋原有水管（市政水未断时无限供水），停水后自动恢复为可手动接管（扳手+上方雨水收集桶）。Auto-connect player-placed water fixtures inside existing houses to the building's original plumbing; after water shutoff they revert to manual plumbing.
+modversion=1.0.0
+versionMin=42.20

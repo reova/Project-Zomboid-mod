@@ -1,0 +1,8 @@
+id=中文模组备注与分类预设
+name=中文模组备注与分类预设
+description=为已收录的模组自动补齐带工坊作品前缀的中文功能备注，并整理到八个大类。已有备注与分类优先保留；首次处理后，手动改名、移动、移出分类或删除文件夹均不会被自动覆盖。需启用模组备注和模组文件夹两个前置模组，然后完整重启游戏。
+modversion=1.2.0
+versionMin=42.20
+require=modtag,ModFolders
+incompatible=CNModPresets
+category=features

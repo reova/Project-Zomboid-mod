@@ -1,0 +1,18 @@
+{
+  "GridRVDecorateArmorDoor": "为房车入口门装甲做圣诞装饰",
+  "GridRVDecorateArmorGrilles": "为房车车窗护栏做圣诞装饰",
+  "GridRVDecorateArmorSkirts": "为房车侧裙装甲做圣诞装饰",
+  "GridRVDecorateCowCatcher": "为房车排障器做圣诞装饰",
+  "GridRVDecorateRamV": "为房车尖刺冲角做圣诞装饰",
+  "GridRVMakeArmorDoor": "焊接房车入口门装甲",
+  "GridRVMakeArmorGrilles": "焊接房车车窗护栏",
+  "GridRVMakeArmorSkirts": "焊接房车侧裙装甲",
+  "GridRVMakeBikeCarrier": "焊接房车摩托车架",
+  "GridRVMakeCowCatcher": "焊接房车排障器",
+  "GridRVMakeRamV": "焊接房车尖刺冲角（V 形楔）",
+  "GridRVStripArmorDoor": "把房车圣诞入口门装甲涂回原样",
+  "GridRVStripArmorGrilles": "把房车圣诞车窗护栏涂回原样",
+  "GridRVStripArmorSkirts": "把房车圣诞侧裙装甲涂回原样",
+  "GridRVStripCowCatcher": "把房车圣诞排障器涂回原样",
+  "GridRVStripRamV": "把房车圣诞尖刺冲角涂回原样"
+}

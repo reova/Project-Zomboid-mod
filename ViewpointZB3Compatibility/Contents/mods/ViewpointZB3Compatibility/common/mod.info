@@ -1,0 +1,13 @@
+id=ViewpointZB3Compatibility
+name=Viewpoint - ZombieBuddy 3.0 Compatibility / 兼容修复
+author=老余
+description=修复 ZombieBuddy 3.0.0-beta1/beta3 加载 Viewpoint 时的 Caches$Cache 缺失，以及着色器、兼容清单等内置资源不可读的问题。请放在 ZombieBuddy 之后、Viewpoint 及其扩展之前，并完全重启游戏。保留官方核心文件。Fixes Viewpoint class injection and bundled resource access on ZombieBuddy 3.0.0-beta1/beta3. Load after ZombieBuddy and before Viewpoint and its extensions; restart the game completely. Official core files are preserved.
+modversion=1.0.0
+versionMin=42.20.4
+require=\ZombieBuddy
+loadModAfter=ZombieBuddy
+loadModBefore=Viewpoint,Construction1PViewpoint,ProjectViewpointQOL,ViewpointTileFix,ViewpointThirdPerson,ViewpointSourceMovement,ProjectViewpointParkour,ProjectViewpointADS,ViewpointAdvancedThrowables
+javaJarFile=media/java/client/ViewpointZB3Compatibility.jar
+javaPkgName=local.vpcompat
+ZBVersionMin=3.0.0-beta1
+ZBVersionMax=3.0.0-beta3

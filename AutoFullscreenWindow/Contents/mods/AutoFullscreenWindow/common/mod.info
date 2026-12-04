@@ -1,0 +1,5 @@
+id=AutoFullscreenWindow
+name=Auto Fullscreen Window
+description=Automatically maximizes ordinary windowed mode while keeping the title bar and taskbar visible. Windows only.
+modversion=1.0.0
+versionMin=42.20

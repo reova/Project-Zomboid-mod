@@ -1,0 +1,35 @@
+plugins {
+    id 'java'
+    id 'io.github.zed-0xff.zb-gradle-plugin' version '1.0.3'
+}
+
+tasks.named('compileJava') {
+    enabled = false
+}
+
+tasks.named('processResources') {
+    enabled = false
+}
+
+tasks.named('jar') {
+    archiveFileName = 'AlwaysLightRainZB.jar'
+    destinationDirectory = file(
+        'Contents/mods/AlwaysLightRainZB/42/media/java/client'
+    )
+    from file('build/classes/main')
+    includeEmptyDirs = false
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+
+    doFirst {
+        if (fileTree('build/classes/main').matching { include '**/*.class' }.isEmpty()) {
+            throw new GradleException(
+                'No compiled classes found. Run build.ps1 so javac completes before signing.'
+            )
+        }
+    }
+}
+
+zbSigning {
+    jarTask = 'jar'
+}

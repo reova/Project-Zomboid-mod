@@ -1,0 +1,35 @@
+plugins {
+    id 'java'
+    id 'io.github.zed-0xff.zb-gradle-plugin' version '1.0.3'
+}
+
+tasks.named('compileJava') {
+    enabled = false
+}
+
+tasks.named('processResources') {
+    enabled = false
+}
+
+tasks.named('jar') {
+    archiveFileName = providers.gradleProperty('releaseJarName').getOrElse('TrailerStayAttachedZombieBuddyEnhanced.jar')
+    destinationDirectory = file(
+        'Contents/mods/TrailerStayAttachedZombieBuddyEnhanced/42/media/java/client'
+    )
+    from file(providers.gradleProperty('releaseClasses').getOrElse('build/classes/main'))
+    includeEmptyDirs = false
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+
+    doFirst {
+        if (fileTree(providers.gradleProperty('releaseClasses').getOrElse('build/classes/main')).matching { include '**/*.class' }.isEmpty()) {
+            throw new GradleException(
+                'No compiled classes found. Run build-enhanced.ps1 so javac completes before signing.'
+            )
+        }
+    }
+}
+
+zbSigning {
+    jarTask = 'jar'
+}

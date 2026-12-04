@@ -1,0 +1,8 @@
+id=GoMSpawnRates
+name=GoM 刷新率扩展 / GoM Spawn Rate Extension
+description=Category-based loot spawn rate multipliers for Guns of Marz (GoM). Default 1 keeps GoM original rates exactly; 0 disables a category; maximum 10. Applies to newly spawned/replenished container, vehicle and bag loot only. Load after Guns of Marz. / 按类别调整 Guns of Marz 战利品刷新率倍率的独立扩展。默认 1 与仅装 GoM 完全一致，0 禁刷，最高 10。只影响之后新生成/补充的容器、车辆与背包战利品。请排在 Guns of Marz 之后。
+modversion=1.0.0
+versionMin=42.16
+require=MarzGuns
+loadModAfter=MarzGuns
+incompatible=GoMSpawnRatesGunsOfMarz,GunsOfMarz

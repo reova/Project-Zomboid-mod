@@ -1,0 +1,9 @@
+name=老余汉化JAVA版
+id=LaoYuTranslationJava
+description=为需要Java批准的模组及Viewpoint扩展提供汉化。覆盖Viewpoint、PZ_Optimization、高级投掷、QOL、屋顶修复、第一人称建造、第三人称相机、Source风格移动、跑酷、开镜瞄准、Viewpoint界面、沉浸式驾驶和真实天气与光照，并补充23个光影包中文。
+modversion=1.24.0
+versionMin=42.21
+require=\ZombieBuddy
+ZBVersionMin=2.3.0
+loadModAfter=Viewpoint,PZ_Optimization,ViewpointAdvancedThrowables,Construction1PViewpoint,ProjectViewpointQOL,ViewpointTileFix,ViewpointThirdPerson,ViewpointSourceMovement,ProjectViewpointParkour,ProjectViewpointADS,ViewpointUI,ImmersiveDriving,ViewpointTrueWeathers,FishingView,ViewpointRightClick,ViewpointRollingHills,isometricnomore,GridRV,DaleChieftainRV,GridVans,DeadWorksVehicleFramework,DeadWorksNomadRV,DeadWorksDaleRV
+author=老余

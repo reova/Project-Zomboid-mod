@@ -1,0 +1,5 @@
+version=1
+title=始终小雨声 / Always Light Rain
+description=无论小雨、大雨还是风暴，原版雨声音频强度固定为 0.01；真实天气不变。需要 ZombieBuddy，勿与旧 RainMute 同时启用。
+tags=Build 42;Sound
+visibility=private

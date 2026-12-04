@@ -1,0 +1,10 @@
+id=RainMuteB4220
+name=Rain Sound Mute - B42.20
+author=老余
+description=Mutes only the audible vanilla rain layer. Weather gameplay, visuals, thunder, wind, birds and other ambience are unchanged.
+modversion=1.0.0
+versionMin=42.20
+require=\ZombieBuddy
+javaJarFile=media/java/client/RainMute.jar
+javaPkgName=com.yuruichang.rainmute
+ZBVersionMin=2.3.2

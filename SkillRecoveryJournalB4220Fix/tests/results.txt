@@ -1,0 +1,235 @@
+PASS	native Unicode/control round trip: 0041 006C 0069 0063 0065
+PASS	encoded JSON uses ASCII
+PASS	native Unicode/control round trip: 4E2D 6587
+PASS	encoded JSON uses ASCII
+PASS	native Unicode/control round trip: 0418 0432 0430 043D
+PASS	encoded JSON uses ASCII
+PASS	native Unicode/control round trip: 0063 0061 0066 00E9
+PASS	encoded JSON uses ASCII
+PASS	native Unicode/control round trip: 00C9 0061
+PASS	encoded JSON uses ASCII
+PASS	native Unicode/control round trip: D83D DE00
+PASS	encoded JSON uses ASCII
+PASS	native Unicode/control round trip: 0061 0022 0062 005C 0063 000A 000D 0009 0000 0008 000C 001F
+PASS	encoded JSON uses ASCII
+PASS	surrogate pair decoded as native emoji
+PASS	raw UTF-8 reader text accepted
+PASS	nested JSON values/numbers
+PASS	reject invalid JSON: {"x":1}junk
+PASS	reject invalid JSON: {"x":1,}
+PASS	reject invalid JSON: {"x":1,"x":2}
+PASS	reject invalid JSON: "\uQQQQ"
+PASS	reject invalid JSON: [01]
+PASS	reject invalid JSON: [1e]
+PASS	reject invalid JSON: "ab"
+PASS	reject cycles
+PASS	reject non-finite XP
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	preserve upstream gameplay/table references: old
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/Alice/1
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/Alice/2
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/Alice/3
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/Alice/4
+PASS	stable bytes and no byte-input loop
+PASS	upstream display sees patched storage
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	preserve upstream gameplay/table references: old
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/中文/1
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/中文/2
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/中文/3
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/中文/4
+PASS	stable bytes and no byte-input loop
+PASS	upstream display sees patched storage
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	preserve upstream gameplay/table references: old
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/Иван/1
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/Иван/2
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/Иван/3
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/Иван/4
+PASS	stable bytes and no byte-input loop
+PASS	upstream display sees patched storage
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	preserve upstream gameplay/table references: old
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/Éa/1
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/Éa/2
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/Éa/3
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/Éa/4
+PASS	stable bytes and no byte-input loop
+PASS	upstream display sees patched storage
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	preserve upstream gameplay/table references: old
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/😀/1
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/😀/2
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/😀/3
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: old/😀/4
+PASS	stable bytes and no byte-input loop
+PASS	upstream display sees patched storage
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	preserve upstream gameplay/table references: new
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/Alice/1
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/Alice/2
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/Alice/3
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/Alice/4
+PASS	stable bytes and no byte-input loop
+PASS	upstream display sees patched storage
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	preserve upstream gameplay/table references: new
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/中文/1
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/中文/2
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/中文/3
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/中文/4
+PASS	stable bytes and no byte-input loop
+PASS	upstream display sees patched storage
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	preserve upstream gameplay/table references: new
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/Иван/1
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/Иван/2
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/Иван/3
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/Иван/4
+PASS	stable bytes and no byte-input loop
+PASS	upstream display sees patched storage
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	preserve upstream gameplay/table references: new
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/Éa/1
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/Éa/2
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/Éa/3
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/Éa/4
+PASS	stable bytes and no byte-input loop
+PASS	upstream display sees patched storage
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	preserve upstream gameplay/table references: new
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/😀/1
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/😀/2
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/😀/3
+PASS	stable bytes and no byte-input loop
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	reload retains XP/identity/recipes/used XP: new/😀/4
+PASS	stable bytes and no byte-input loop
+PASS	upstream display sees patched storage
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	legacy raw Chinese ledger retains record
+PASS	legacy txt retained unchanged
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	empty txt migration marker cannot shadow JSON
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	failed JSON migration reports error
+PASS	failed JSON migration retains original txt
+PASS	file migration retries with XP intact
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	failed item migration raises an error
+PASS	failed item migration leaves item data intact
+PASS	item migration retries successfully
+PASS	successful item migration preserves upstream already-read protection
+PASS	silent primary truncation detected
+PASS	verified previous content preserved in backup
+PASS	pending copy preserves newest XP
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	corrupt JSON blocks journal access
+PASS	corrupt JSON never replaced with empty state
+PASS	oversized ledger rejected before parsing
+PASS	readers close after parse rejection and oversize failure
+PASS	read exception propagated
+PASS	reader closes on read exception
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	missing historic record is reported
+PASS	missing record does not overwrite ledger
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	cross-account interaction persists owner journal
+PASS	admin returns detached copy
+PASS	admin edit works
+PASS	admin cannot invent records
+PASS	admin delete persists
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	client uses display mirror
+PASS	client never writes authoritative files
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	single-player keeps shared route
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+PASS	single-player new character retains journal record
+SRJ B42.20 Fix: Unicode ledger storage installed (1.1.0)
+SRJ B42.20 Fix: respawn support loaded (1.1.0)
+PASS	upgrade only resets newly supported read-XP fields
+PASS	ordinary reload does not reset modern XP
+SRJ B42.20 Fix: reset life-bound state (player death)
+PASS	death resets modern readXP
+SRJ B42.20 Fix: reset life-bound state (player death)
+PASS	server character-death event resets modern readXP
+PASS	non-player character death ignored
+PASS	do not invent removed upstream functions
+SRJ B42.20 Fix: respawn support loaded (1.1.0)
+SRJ B42.20 Fix: reset life-bound state (one-time migration)
+SRJ B42.20 Fix: reset life-bound state (player death)
+SRJ B42.20 Fix: reset life-bound state (one-time migration)
+SRJ B42.20 Fix: reset life-bound state (player death)
+SRJ B42.20 Fix: reset server ledger (player death)
+SRJ B42.20 Fix: migrated server ledger
+PASS: SRJ Build 42.20 respawn fix lifecycle tests
+ALL_FIX_CHECKS_PASSED	162.0

@@ -1,0 +1,31 @@
+动物落地与假人加载修复（测试版） 1.0.0-test
+作者：老余
+适用：Project Zomboid 42.21.x，需要已正常安装的 ZombieBuddy 2.3.4 Java 运行时。
+
+安装
+1. 完全退出游戏。
+2. 将整个 SaveEntryGuard 文件夹复制到 C:\Users\你的用户名\Zomboid\mods\ 下。
+   正确结构：mods\SaveEntryGuard\42\mod.info。
+3. 启动游戏，在主菜单模组中启用“动物落地与假人加载修复（测试版）”。
+4. 编辑故障存档的模组配置，也启用本模组，然后完全退出并重启游戏。
+5. 如果 ZombieBuddy 出现新 Java 模组许可界面，核对名称后允许加载本补丁。
+
+修复范围
+- 没有人体外观时跳过衣物破洞操作，避免动物落地触发 HumanVisual 空指针；保留外层落地、伤害处理。
+- 假人的 modelScriptName 为 null 时暂缓模型同步，让建筑加载和衣物移除继续；原版后续初始化得到模型名称后正常同步。
+- 不删除动物、假人或地图，不随机重穿假人衣物，不修改游戏安装文件。
+- 这不是全部异常的通用修复。若某假人的模型定义始终缺失，本补丁可以避开该处空指针，但不保证其外观正常。
+
+测试
+先复制故障存档，在副本上测试。进入后观察原卡死区域、动物落地和假人，保存退出后再加载一次。
+console.txt 中应有 ZombieBuddy 对以下两个目标的 patching/Transformed 记录：
+zombie.characterTextures.BloodClothingType.addHole
+zombie.iso.objects.IsoMannequin.syncModel
+防护实际触发时会输出 [SaveEntryGuard]，包括触发次数；假人日志含坐标（可用时）与初始化状态。
+计数日志在前3次及2的幂次输出，避免每帧刷屏。
+正常操作没有触发防护时，没有触发日志并不代表安装失败，应先核对上述补丁加载记录。
+测试后请保留 console.txt 和 Logs 中对应时间的 DebugLog；说明能否进入、是否保存重进成功。
+
+卸载
+关闭游戏，在存档及主菜单模组配置中停用本模组，完全退出后移走 mods\SaveEntryGuard 文件夹。
+补丁不会写入专有存档数据；若原始触发条件仍存在，停用后仍可能遇到同样错误。

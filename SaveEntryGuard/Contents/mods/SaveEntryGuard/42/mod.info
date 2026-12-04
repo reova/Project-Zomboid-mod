@@ -1,0 +1,11 @@
+id=SaveEntryGuard
+name=动物落地与假人加载修复（测试版）
+author=老余
+modversion=1.0.0-test
+description=针对42.21动物落地空外观和服装假人空模型同步异常的定点防护。需要ZombieBuddy Java运行时，启用后完全重启游戏。
+versionMin=42.21
+versionMax=42.21.99
+require=\ZombieBuddy
+javaJarFile=media/java/shared/SaveEntryGuard.jar
+javaPkgName=local.saveguard
+ZBVersionMin=2.3.4

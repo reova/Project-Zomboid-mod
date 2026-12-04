@@ -1,0 +1,19 @@
+{
+  "workshops": {
+    "3809306528": {
+      "file_count": 9,
+      "files": {
+        "mods/Viewpoint/42/media/java/client/Viewpoint.jar": "94fedda302ab6c17ba1b38495789e4c9781d52823fb8204214c85402e3cab41f",
+        "mods/Viewpoint/42/media/lua/client/Viewpoint_FrameCapOptions.lua": "fb968c689920fa11f4b5f1ff18f4a926a2032c3d596bf5674b0c85d8f29a0405",
+        "mods/Viewpoint/42/media/lua/client/Viewpoint_Interact.lua": "40334e734637eb79cdc701c6c4e7080d6a786d21fc9237928e24b47624dfb74a",
+        "mods/Viewpoint/42/media/lua/client/Viewpoint_Loot.lua": "2bb2b2dee5e752daf71af0a817e850cbee17ffe6f612f049974f91d42a2f814c",
+        "mods/Viewpoint/42/media/lua/client/Viewpoint_Mouse.lua": "20214f6096fb1dcc9bfe95c608e270e1b99129c0df02d6f8fa40aa9944b2e092",
+        "mods/Viewpoint/42/media/lua/client/Viewpoint_Options.lua": "450895ae394a9ab223762f0706ffca169780e1cf41ff422b7bca6bd73ef953bc",
+        "mods/Viewpoint/common/mod.info": "39ad4ee14ef42bf057852a83e16ff440fb47f418c776c629f7dc213fd21f38b7",
+        "mods/Viewpoint/common/poster.png": "6b1ef6292d8dd939e97e70b3968a47942bf63ef3dce1b736584605d6f8707d41",
+        "mods/Viewpoint/LICENSE": "f127293cc98e1845ba180e8696b2c23fb93444a929f2b43eb8267728b6f77c74"
+      }
+    }
+  },
+  "notes": "0.1.5a-hotfix只读源快照；本轮未修改任何目标文件。"
+}

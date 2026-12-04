@@ -1,0 +1,7 @@
+{
+  "UI_RainMute_Title": "Rain Sound Mute",
+  "UI_RainMute_RainMode": "Rain Mode",
+  "UI_RainMute_RainMode_Tooltip": "Choose the rain sound mode. Only the audible rain layer changes; weather gameplay, visuals, thunder, wind, birds and other ambience stay unchanged.",
+  "UI_RainMute_Original": "Original rain sound",
+  "UI_RainMute_Muted": "Muted rain sound"
+}

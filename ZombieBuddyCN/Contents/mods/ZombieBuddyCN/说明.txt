@@ -1,0 +1,27 @@
+ZombieBuddyCN —— ZombieBuddy 简体中文汉化
+作者：老余
+
+覆盖内容：
+1. 设置界面选项（水印不透明度、抑制沙盒日志、自动修复模组顺序、修复审批光标、macOS Retina 显示缩放修复）。
+2. “ZombieBuddy 未安装”提示窗口。
+3. Java 模组审批界面（ImGui / TinyFD / 控制台；Swing 子进程通过附加汉化代理覆盖）。
+4. 左上角 ZombieBuddy 水印、预加载状态行与加载提示文字。
+
+1.1.2 修复：从 ZombieBuddy 3.0 内存加载器保留的资源表读取中文字体，解决授权界面
+中文显示为问号、日志提示 bundled font resource is missing 的问题。
+
+首次启动：请在（英文）审批窗口允许（Allow）ZombieBuddyCN（条目带 [Preload] 徽标，
+表示预加载已声明且签名有效）；官方逻辑会自动登记预加载。勾选 Save decisions 仅用于
+避免下次重复审批，不是预加载条件。
+重启游戏后：审批界面与水印即为中文，且对之后出现的其他 Java 模组同样生效。
+
+兼容 ZombieBuddy 2.3.4 稳定版与 3.0.0-beta1。两个框架版本不能共存，请只安装、
+启用其中一个。
+
+停用：游戏加载时按住 Shift 强制显示审批窗口，对该 Mod 选择拒绝（No），
+官方逻辑会移除预加载登记。
+
+本模组不修改原 ZombieBuddy.jar，不修改 ~/.zombie_buddy 配置，不改动任何审批/签名
+安全逻辑；仅替换显示文字并注入中文字形。
+
+详见随包 README.md 与 docs/ 目录。

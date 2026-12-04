@@ -1,0 +1,67 @@
+[h1]碾压尸体稳定驾驶 / Stable Corpse Driving[/h1]
+
+[b]高速碾过僵尸尸体时，车辆不再失去控制。[/b]
+
+当车辆高速行驶碾过僵尸尸体时，原版物理会把车“抛起来”，导致短暂无法操控、仪表盘整块闪烁。本模组让车身始终保持贴地，转向、油门、刹车始终有效，同时保留原版的碰撞判定与受损逻辑。
+
+[h2]功能[/h2]
+[list]
+[*]高速碾过僵尸尸体时车辆不再被抛起失控，转向和油门始终响应。
+[*]不移动、不删除尸体，尸体及其物品位置完全不变。
+[*]碰撞判定保持原版：碾尸体的撞击判定、撞击声、车辆正常受损（如轮胎磨损）均保留。
+[*]撞墙、撞树、撞活僵尸等真实碰撞行为与原版一致，车辆依然可能翻车或损坏。
+[*]仪表盘只在部件严重受损或部件被摧毁时闪红，不再因轻微磨损整块闪烁。
+[*]不影响僵尸、动物、物品及其他游戏规则。
+[*]支持单人游戏和多人游戏。
+[/list]
+
+[h2]原理[/h2]
+原版车轮碾过尸体时，会给该轮子施加一个向上的冲量，冲量大小由尸体 modData 中的 corpseSize 决定（僵尸尸体没有该字段，默认按 1.0 计算）。高速或同一格内多具尸体时，冲量叠加会把车辆抬离地面，造成短暂无法操控。本模组把僵尸尸体的 corpseSize 调低为 0.1，使上抛冲量几乎消失、车身保持贴地，但碰撞本身依然发生。
+
+[h2]兼容性[/h2]
+[list]
+[*]Project Zomboid Build 42.20+
+[*]单人游戏 / 多人游戏
+[*]可添加到现有存档
+[*]无前置模组
+[*]不添加物品、配方或沙盒设置
+[/list]
+
+[h2]模组信息[/h2]
+[b]Mod ID:[/b] StableCorpseDriving
+[b]Version:[/b] 1.0.0
+
+[hr][/hr]
+
+[h1]Stable Corpse Driving[/h1]
+
+[b]Your vehicle keeps full control when driving over zombie corpses at speed.[/b]
+
+In vanilla, running over zombie corpses at speed launches the vehicle into the air with upward wheel impulses, briefly leaving it uncontrollable while the dashboard flashes. This mod keeps the car planted so steering, throttle, and brakes always respond — while collision detection and damage behave exactly like vanilla.
+
+[h2]Features[/h2]
+[list]
+[*]The vehicle is no longer launched into the air when driving over zombie corpses; steering and throttle stay responsive at any speed.
+[*]No corpse is moved or removed; corpses and their items stay exactly where they are.
+[*]Vanilla collision is preserved: run-over hits, impact sounds, and normal vehicle wear (such as wheel damage) still occur.
+[*]Real collisions (walls, trees, live zombies) behave exactly like vanilla; the car can still flip or take damage.
+[*]The dashboard only flashes red for severe damage or a destroyed part, instead of blinking on every minor run-over scratch.
+[*]Zombies, animals, items, and other game rules are unaffected.
+[*]Works in single-player and multiplayer.
+[/list]
+
+[h2]How It Works[/h2]
+Vanilla applies an upward impulse to each wheel that runs over a corpse. The strength is scaled by the corpse's corpseSize mod data (zombie corpses have none, so it defaults to 1.0). At high speed, or with several corpses in one tile, the impulses stack and launch the car off the ground. This mod sets zombie corpses' corpseSize to 0.1, making the launch impulse nearly disappear so the car stays grounded — the collision itself still happens.
+
+[h2]Compatibility[/h2]
+[list]
+[*]Project Zomboid Build 42.20+
+[*]Single-player / Multiplayer
+[*]Can be added to an existing save
+[*]No required mods
+[*]Adds no items, recipes, or sandbox settings
+[/list]
+
+[h2]Mod Information[/h2]
+[b]Mod ID:[/b] StableCorpseDriving
+[b]Version:[/b] 1.0.0

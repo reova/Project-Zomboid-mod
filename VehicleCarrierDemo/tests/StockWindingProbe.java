@@ -1,0 +1,1 @@
+public class StockWindingProbe {public static void main(String[] args)throws Exception {AssetProbe.main(args);for(String name:new String[]{"BeerBottle","Bowl","BleachBottle"}){System.out.println(name);MaterialProbe.winding(GameMesh.load(java.nio.file.Path.of("media/models_X/"+name+".x")));}}}

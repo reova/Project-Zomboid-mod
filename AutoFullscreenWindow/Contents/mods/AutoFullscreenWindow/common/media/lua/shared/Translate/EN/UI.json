@@ -1,0 +1,4 @@
+{
+    "UI_AutoFullscreenWindow_Name": "Auto fullscreen (windowed)",
+    "UI_AutoFullscreenWindow_Tooltip": "Available only in ordinary windowed mode. Automatically maximizes the game to the current monitor's work area, keeping the title bar and taskbar visible. Run Install Window Helper.cmd from the mod folder first."
+}

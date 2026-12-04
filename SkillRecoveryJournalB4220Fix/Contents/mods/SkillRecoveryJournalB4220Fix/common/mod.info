@@ -1,0 +1,6 @@
+id=SkillRecoveryJournalB4220Fix
+name=Skill Recovery Journal - Build 42.20 Respawn & Ledger Fix
+description=Independent SRJ compatibility patch: respawn XP reset, Unicode journal storage, safe legacy ledger migration and verified writes. Requires the original Skill Recovery Journal.
+modversion=1.1.0
+versionMin=42.20
+require=SkillRecoveryJournal
